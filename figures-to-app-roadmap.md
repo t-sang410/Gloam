@@ -1,0 +1,73 @@
+# From Idea → Characters In The App: Step-by-Step Strategy
+
+_Date: 2026-06-08 · The production + integration pipeline for the Lumins. Work top to bottom; check off as you go._
+
+## Guiding principle: validate the loop with ONE hero before mass-producing
+Producing all 13 Lumins × 3 stages = 39 finished assets. **Don't.** Get **Steep** fully alive and wired into the app first, confirm the unboxing + evolution actually feels good on a real device, *then* mass-produce the rest. One vertical slice beats 39 half-assets.
+
+---
+
+## STAGE 0 — Setup (before any art) · ~half a day
+- [ ] 0.1 **Name search.** Quick USPTO + App Store + Google search for "Lumins" and "Steep" (and your app name). Names can change now cheaply, not later. Shortlist 2–3 backups.
+- [ ] 0.2 **Pick your AI image tool.** Midjourney is best for *character consistency* (`--cref` character reference). Note budget for a freelance illustrator to finalize the hero (Fiverr/Upwork, ~$50–300 for one character).
+- [ ] 0.3 **Set up an asset folder + naming convention** now: `lumin_<name>_<stage>_<layer>` (e.g. `steep_radiant_glow`).
+
+## STAGE 1 — Lock ONE hero (Steep) → derive the whole style · ~2–4 days
+- [ ] 1.1 Paste the [art brief](art-brief-hero-lumin-steep.md) prompt into your AI tool. Generate a batch. **Pick the strongest *silhouette*** (squint test: is it readable as a glowing dumpling at thumbnail size?).
+- [ ] 1.2 Make a **character sheet** of the chosen Steep (front / 3-4 angles / expressions) — this becomes your reusable reference image.
+- [ ] 1.3 **Human-finalize Steep's Radiant (Stage 3)** = your canonical hero art. (Critical for IP ownership — pure-AI isn't copyrightable — and it locks consistency.)
+- [ ] 1.4 **Write the Style Guide** from finalized Steep: exact palette hexes, line weight, glow rule, body proportions, the 2-dot face. One page. Everything else obeys it.
+- [ ] 1.5 Produce Steep's **Spark + Glow** stages as the *same character* dimmer/smaller.
+
+## STAGE 2 — Slice Steep into app-ready layers · ~half a day
+- [ ] 2.1 Separate Steep into layers: **body / face / glow / prop (cup+steam) / particles**.
+- [ ] 2.2 Export transparent PNGs (@2x/@3x) or SVGs. Keep layers separate so evolution + glow are composited, not redrawn.
+
+## STAGE 3 — Bring Steep to life in Rive · ~3–5 days (incl. learning Rive)
+- [ ] 3.1 Install Rive + the **rive-ios / SwiftUI runtime**. Do their intro tutorial once.
+- [ ] 3.2 Import Steep's layers; build the **idle animation** (gentle breathing scale + glow pulse).
+- [ ] 3.3 Build a **State Machine** with one input `streakLevel` → states **Spark / Glow / Radiant** (+ transition animations between them).
+- [ ] 3.4 Add the **rarity effect hooks** (particles, aura) as toggizable layers — Steep is Common so keep it subtle, but build the slot now.
+- [ ] 3.5 Build the **blind-box reveal** animation (anticipation → glow flare sized to rarity → character settle). Make it reusable.
+- [ ] ➜ **This Steep Rive file is now your TEMPLATE.** Every other Lumin = swap the art into the same state machine.
+
+## STAGE 4 — Wire the vertical slice into the app · ~3–5 days
+- [ ] 4.1 Define a tiny **catalog file** `lumins.json`: `id, name, rarity, odds, series, riveAsset, stageThresholds, dupeRefund`. Start with just Steep + 2 placeholders.
+- [ ] 4.2 On **session complete** → weighted random draw → play reveal → add to collection (local SwiftData).
+- [ ] 4.3 **Active companion on Home**: render Steep's Rive, drive `streakLevel` from the user's current streak so it visibly evolves.
+- [ ] 4.4 **Collection gallery**: owned Lumins + silhouettes of un-owned (the chase).
+- [ ] 4.5 Duplicate handling → shards/coins.
+
+## STAGE 5 — Validate the FEELING (the real gate) · ~1 week
+- [ ] 5.1 On a **real device** (Screen Time APIs don't work in Simulator): does the unboxing give a hit? Does hitting Radiant on a 7-day streak feel earned?
+- [ ] 5.2 Put it in front of **5–10 target users** (18–30). Watch: do they want to open another box? Do they care about the streak/evolution?
+- [ ] 5.3 Tune odds, streak thresholds, earn rates. **Only proceed if the loop feels good.**
+
+## STAGE 6 — Mass-produce the roster (now that the loop is proven) · ~1–2 weeks
+- [ ] 6.1 Using Steep's character sheet as `--cref` + the Style Guide, generate the other **6 commons**, **3 rares**, **2 epics**, **1 secret (Lull)** — each = base + 3 stages.
+- [ ] 6.2 Human-pass each to clean + enforce consistency.
+- [ ] 6.3 **Set review:** lay all 13 side by side. Do rarities read at a glance (commons simple, epics/secret elaborate)? Fix outliers.
+- [ ] 6.4 Slice each into layers; drop art into the **Rive template**; export.
+- [ ] 6.5 Fill out `lumins.json` with all 13.
+
+## STAGE 7 — Final integration + polish · ~3–5 days
+- [ ] 7.1 Full collection live; all odds + duplicate logic wired.
+- [ ] 7.2 Backgrounds/themes purchase + apply.
+- [ ] 7.3 Polish reveal sound, haptics, evolution celebration moment.
+- [ ] 7.4 Ship to TestFlight beta.
+
+---
+
+## The dependency chain (what blocks what)
+`Name check → Hero Steep finalized → Style Guide → Rive template → vertical slice in app → VALIDATE → mass-produce 12 → full integration → beta`
+
+## Decision shortcut: Rive now, or ship-fast first?
+- **Recommended:** do Steep in **Rive** from the start — once one character's state machine works, the other 12 are art-swaps, and evolution/reveal are far better.
+- **Ship-fast fallback (if Rive's learning curve stalls you):** v0 with **layered PNGs + native SwiftUI animation** (scale-breathing, glow opacity, particle emitter) and a single video/Lottie for the reveal. Validate the loop, upgrade to Rive after. Don't let tooling block validation.
+
+## Rough timeline
+Hero + slice + validation: **~3 weeks.** Full roster + integration after validation: **~3–4 more weeks.** (Runs in parallel with the app's blocking-engine build and the Apple entitlement wait.)
+
+## Sources
+- [Rive vs Lottie (Rive)](https://rive.app/blog/rive-as-a-lottie-alternative) · [Stop Using Lottie for Characters (DEV)](https://dev.to/uianimation/stop-using-lottie-for-characters-why-rive-is-the-future-of-app-animation-1hjf) · [Lottie vs Rive performance (Callstack)](https://www.callstack.com/blog/lottie-vs-rive-optimizing-mobile-app-animation)
+- [Midjourney consistent characters / --cref (ImaginePro)](https://www.imaginepro.ai/blog/2025/7/create-consistent-characters-midjourney)
