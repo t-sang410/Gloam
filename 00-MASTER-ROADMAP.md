@@ -44,7 +44,7 @@ The whole point of Phase 0 is to start the clocks that you can't speed up later.
 - [x] 📌 **Flag for the fall:** before earning meaningful revenue in Canada, consult a **cross-border (HK↔Canada) tax advisor** and **UBC International Student Advising** re: tax residency + study-permit work rules.
 
 **🛠 Build**
-- [ ] Install Xcode; create the **Git repo** (`git init` — your working dir isn't versioned yet).
+- [X] Install Xcode; create the **Git repo** (`git init` — your working dir isn't versioned yet).
 - [ ] Set up your AI coding tool (Claude Code / Cursor) pointed at the repo + the spec.
 
 **GATE 0:** Entitlement request submitted, dev account active, names chosen. ✅ → continue (you don't wait for entitlement approval to keep going).
@@ -75,7 +75,7 @@ Don't build for months on an unproven idea.
 
 ## PHASE 3 — Hero character + visual system (Weeks 3–5, 🎨 parallel) 
 Follow [figures→app roadmap](figures-to-app-roadmap.md) Stages 0–3.
-- [ ] Generate → pick → **human-finalize Steep**; write the 1-page **Style Guide**.
+- [ ] ~~Generate → pick~~ (done 2026-06-09 — style locked in [gloam-style-reference.md](gloam-style-reference.md)) → **commission the human artist to finalize Steep** per [artist-commission-brief.md](artist-commission-brief.md): reference pack → paid test piece → full layered commission (~$200–750 all-in, incl. the 1-page style sheet the artist delivers).
 - [ ] Build the **Rive template** (idle + glow + Spark/Glow/Radiant state machine + reusable reveal).
 - [ ] ⚖️ Once the hero design is locked, **file a trademark** for the app + species name.
 

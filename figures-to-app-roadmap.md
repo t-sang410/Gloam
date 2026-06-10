@@ -12,16 +12,15 @@ Producing all 13 Gloams × 3 stages = 39 finished assets. **Don't.** Get **Steep
 - [ ] 0.2 **Pick your AI image tool.** Midjourney is best for *character consistency* (`--cref` character reference). Note budget for a freelance illustrator to finalize the hero (Fiverr/Upwork, ~$50–300 for one character).
 - [ ] 0.3 **Set up an asset folder + naming convention** now: `gloam_<name>_<stage>_<layer>` (e.g. `steep_radiant_glow`).
 
-## STAGE 1 — Lock ONE hero (Steep) → derive the whole style · ~2–4 days
-- [ ] 1.1 Paste the [art brief](art-brief-hero-gloam-steep.md) prompt into your AI tool. Generate a batch. **Pick the strongest *silhouette*** (squint test: is it readable as a glowing dumpling at thumbnail size?).
-- [ ] 1.2 Make a **character sheet** of the chosen Steep (front / 3-4 angles / expressions) — this becomes your reusable reference image.
-- [ ] 1.3 **Human-finalize Steep's Radiant (Stage 3)** = your canonical hero art. (Critical for IP ownership — pure-AI isn't copyrightable — and it locks consistency.)
-- [ ] 1.4 **Write the Style Guide** from finalized Steep: exact palette hexes, line weight, glow rule, body proportions, the 2-dot face. One page. Everything else obeys it.
-- [ ] 1.5 Produce Steep's **Spark + Glow** stages as the *same character* dimmer/smaller.
+## STAGE 1 — Lock ONE hero (Steep) → derive the whole style · ~2–4 days AI + ~2 weeks artist turnaround
+- [x] 1.1 ~~Generate a batch, pick the strongest silhouette~~ **DONE 2026-06-09:** style locked from 3 approved generations (knit/moss/sprout.png) → [gloam-style-reference.md](gloam-style-reference.md); Steep pose/shape ref picked (closed-eyes variant via Vary-Region if needed).
+- [ ] 1.2 **Assemble the artist reference pack** — exact contents listed in [artist-commission-brief.md](artist-commission-brief.md) Step 1 (~30 min).
+- [ ] 1.3 **Hire + commission the human artist** to finalize Steep — follow [artist-commission-brief.md](artist-commission-brief.md) end-to-end: find 3–5 animation-prep artists (Step 2) → paid flat test piece, ~$50–150 (Step 3) → full commission with the copy-paste spec: Radiant master + Spark/Glow stages + separated layers + 1-page style sheet, ~$150–600 (Step 4) → contract terms incl. IP transfer + no-AI clause (Step 5). (Human redraw is critical: pure-AI isn't copyrightable, and it locks series consistency.)
+- [ ] 1.4 **Accept the delivery** against the checklist in the brief (Step 6) — layers complete + named, 3 stages read as one character, copyright assignment in writing.
 
-## STAGE 2 — Slice Steep into app-ready layers · ~half a day
-- [ ] 2.1 Separate Steep into layers: **body / face / glow / prop (cup+steam) / particles**.
-- [ ] 2.2 Export transparent PNGs (@2x/@3x) or SVGs. Keep layers separate so evolution + glow are composited, not redrawn.
+## STAGE 2 — Verify the layers are app-ready · ~half an hour
+- [ ] 2.1 Open the delivered PSD: every layer present (**body / eyes / mouth / blush / glow_inner / glow_pool / prop_cup / prop_steam / particles / shadow**), each fully painted where overlapped.
+- [ ] 2.2 Confirm per-layer transparent PNG exports named `steep_<stage>_<layer>.png`; file them into the asset folder (0.3 convention).
 
 ## STAGE 3 — Bring Steep to life in Rive · ~3–5 days (incl. learning Rive)
 - [ ] 3.1 Install Rive + the **rive-ios / SwiftUI runtime**. Do their intro tutorial once.
