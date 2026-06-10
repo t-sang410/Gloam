@@ -1,19 +1,19 @@
 # From Idea → Characters In The App: Step-by-Step Strategy
 
-_Date: 2026-06-08 · The production + integration pipeline for the Lumins. Work top to bottom; check off as you go._
+_Date: 2026-06-08 · The production + integration pipeline for the Gloams. Work top to bottom; check off as you go._
 
 ## Guiding principle: validate the loop with ONE hero before mass-producing
-Producing all 13 Lumins × 3 stages = 39 finished assets. **Don't.** Get **Steep** fully alive and wired into the app first, confirm the unboxing + evolution actually feels good on a real device, *then* mass-produce the rest. One vertical slice beats 39 half-assets.
+Producing all 13 Gloams × 3 stages = 39 finished assets. **Don't.** Get **Steep** fully alive and wired into the app first, confirm the unboxing + evolution actually feels good on a real device, *then* mass-produce the rest. One vertical slice beats 39 half-assets.
 
 ---
 
 ## STAGE 0 — Setup (before any art) · ~half a day
-- [ ] 0.1 **Name search.** Quick USPTO + App Store + Google search for "Lumins" and "Steep" (and your app name). Names can change now cheaply, not later. Shortlist 2–3 backups.
+- [ ] 0.1 **Name search.** Quick USPTO + App Store + Google search for "Gloams" and "Steep" (and your app name). Names can change now cheaply, not later. Shortlist 2–3 backups.
 - [ ] 0.2 **Pick your AI image tool.** Midjourney is best for *character consistency* (`--cref` character reference). Note budget for a freelance illustrator to finalize the hero (Fiverr/Upwork, ~$50–300 for one character).
-- [ ] 0.3 **Set up an asset folder + naming convention** now: `lumin_<name>_<stage>_<layer>` (e.g. `steep_radiant_glow`).
+- [ ] 0.3 **Set up an asset folder + naming convention** now: `gloam_<name>_<stage>_<layer>` (e.g. `steep_radiant_glow`).
 
 ## STAGE 1 — Lock ONE hero (Steep) → derive the whole style · ~2–4 days
-- [ ] 1.1 Paste the [art brief](art-brief-hero-lumin-steep.md) prompt into your AI tool. Generate a batch. **Pick the strongest *silhouette*** (squint test: is it readable as a glowing dumpling at thumbnail size?).
+- [ ] 1.1 Paste the [art brief](art-brief-hero-gloam-steep.md) prompt into your AI tool. Generate a batch. **Pick the strongest *silhouette*** (squint test: is it readable as a glowing dumpling at thumbnail size?).
 - [ ] 1.2 Make a **character sheet** of the chosen Steep (front / 3-4 angles / expressions) — this becomes your reusable reference image.
 - [ ] 1.3 **Human-finalize Steep's Radiant (Stage 3)** = your canonical hero art. (Critical for IP ownership — pure-AI isn't copyrightable — and it locks consistency.)
 - [ ] 1.4 **Write the Style Guide** from finalized Steep: exact palette hexes, line weight, glow rule, body proportions, the 2-dot face. One page. Everything else obeys it.
@@ -29,13 +29,13 @@ Producing all 13 Lumins × 3 stages = 39 finished assets. **Don't.** Get **Steep
 - [ ] 3.3 Build a **State Machine** with one input `streakLevel` → states **Spark / Glow / Radiant** (+ transition animations between them).
 - [ ] 3.4 Add the **rarity effect hooks** (particles, aura) as toggizable layers — Steep is Common so keep it subtle, but build the slot now.
 - [ ] 3.5 Build the **blind-box reveal** animation (anticipation → glow flare sized to rarity → character settle). Make it reusable.
-- [ ] ➜ **This Steep Rive file is now your TEMPLATE.** Every other Lumin = swap the art into the same state machine.
+- [ ] ➜ **This Steep Rive file is now your TEMPLATE.** Every other Gloam = swap the art into the same state machine.
 
 ## STAGE 4 — Wire the vertical slice into the app · ~3–5 days
-- [ ] 4.1 Define a tiny **catalog file** `lumins.json`: `id, name, rarity, odds, series, riveAsset, stageThresholds, dupeRefund`. Start with just Steep + 2 placeholders.
+- [ ] 4.1 Define a tiny **catalog file** `gloams.json`: `id, name, rarity, odds, series, riveAsset, stageThresholds, dupeRefund`. Start with just Steep + 2 placeholders.
 - [ ] 4.2 On **session complete** → weighted random draw → play reveal → add to collection (local SwiftData).
 - [ ] 4.3 **Active companion on Home**: render Steep's Rive, drive `streakLevel` from the user's current streak so it visibly evolves.
-- [ ] 4.4 **Collection gallery**: owned Lumins + silhouettes of un-owned (the chase).
+- [ ] 4.4 **Collection gallery**: owned Gloams + silhouettes of un-owned (the chase).
 - [ ] 4.5 Duplicate handling → shards/coins.
 
 ## STAGE 5 — Validate the FEELING (the real gate) · ~1 week
@@ -48,7 +48,7 @@ Producing all 13 Lumins × 3 stages = 39 finished assets. **Don't.** Get **Steep
 - [ ] 6.2 Human-pass each to clean + enforce consistency.
 - [ ] 6.3 **Set review:** lay all 13 side by side. Do rarities read at a glance (commons simple, epics/secret elaborate)? Fix outliers.
 - [ ] 6.4 Slice each into layers; drop art into the **Rive template**; export.
-- [ ] 6.5 Fill out `lumins.json` with all 13.
+- [ ] 6.5 Fill out `gloams.json` with all 13.
 
 ## STAGE 7 — Final integration + polish · ~3–5 days
 - [ ] 7.1 Full collection live; all odds + duplicate logic wired.

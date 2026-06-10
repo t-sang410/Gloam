@@ -1,11 +1,11 @@
 # App Name — Shortlist & Strategy
 
-_Date: 2026-06-08 · Brand: cozy screen-time app; focus = light that draws out collectible glowing creatures (the "Lumins")._
+_Date: 2026-06-08 · Brand: cozy screen-time app; focus = light that draws out collectible glowing creatures (the "Gloams")._
 
 ## Naming strategy
 - The obvious light/cozy single-words are **saturated** (Lumi/Lumy/Lume, Lumina, Lumora, Ember, Glimmer, Aglow, Lantern, Nook, Wisp all have apps — and "Lumins" is a photo editor). Short common words get grabbed.
 - **Winning move:** a **distinctive/ownable name** (like Finch, Duolingo, Tamagotchi) + a keyword-rich **App Store subtitle** ("Focus & Collect Cozy Spirits"). The name carries the *brand*; the subtitle carries *discovery (ASO)*. So the name doesn't need to literally say "focus."
-- Keep **"Lumins"** as the creature species name in-app (different category from the photo editor, low conflict), but pick a separate, cleaner **app/store name** to trademark.
+- ~~Keep "Lumins" as the creature species name in-app~~ **Updated 2026-06-09:** creatures renamed **"Gloams"** — one unified brand with the app (see decision below).
 
 ## Availability check (from App Store searches)
 | Name | Vibe | Status |
@@ -29,8 +29,8 @@ _Date: 2026-06-08 · Brand: cozy screen-time app; focus = light that draws out c
 
 _Also-rans worth a look: **Tend** (gentle, but generic), **Emberly**, **Glimmerling**, **Stillglow**, **Lull** (also your secret creature)._
 
-## ✅ DECISION (2026-06-08)
-- **App name: Gloam.** Creatures keep a **separate species name: "Lumins"** (two brand layers, Pokémon-style).
+## ✅ DECISION (2026-06-08, updated 2026-06-09)
+- **App name: Gloam.** Creatures were initially "Lumins" (two brand layers, Pokémon-style); **renamed 2026-06-09 to "Gloams"** — one unified brand: the app is Gloam, the creatures are Gloams.
 - **Backup: Wickle** (cleanest availability) if Gloam is blocked.
 
 ### Why Gloam

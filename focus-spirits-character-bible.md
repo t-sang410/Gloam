@@ -2,10 +2,10 @@
 
 _Date: 2026-06-08 · For: screen-time blind-box app, audience 18–30 · Concept: cozy "Focus Spirits" + streak evolution_
 
-> Working species name: **"Lumins"** (from _lumen_, light). Placeholder — run a trademark/App Store name search before locking. Alternatives: Glimmers, Wisps, Emberlings, Calmlings.
+> Species name: **"Gloams"** — locked 2026-06-09 (formerly working name "Lumins"). Shares the app's name and root: "gloam" = twilight, Old English _glōm_, akin to _glōwan_ "to glow." One unified brand: the app is Gloam, the creatures are Gloams. Trademark filing should cover both uses.
 
 ## 1. The world & emotional hook (the "tribe")
-Lumins are tiny, shy creatures made of **focus-light**. When you doomscroll, the world dims and the Lumins hide. When you focus, your attention becomes light that **draws them out and rekindles them.** You're not fighting your phone — you're **bringing a quiet little world back to life.**
+Gloams are tiny, shy creatures made of **focus-light**. When you doomscroll, the world dims and the Gloams hide. When you focus, your attention becomes light that **draws them out and rekindles them.** You're not fighting your phone — you're **bringing a quiet little world back to life.**
 
 This reframes the whole app emotionally: every focus session literally lights up your collection. It's cozy, low-pressure (no Tamagotchi-death stress), and gives the 18–30 "soft life / cozy productivity" aesthetic a home.
 
@@ -13,7 +13,7 @@ This reframes the whole app emotionally: every focus session literally lights up
 The thing that makes IP win is **one recognizable silhouette + one repeatable rule.** Ours:
 
 - **Silhouette:** a small, rounded **dumpling/blob body** (triggers the nurturing instinct) with a soft **glow/flame on top** — like a cozy will-o'-wisp or living candle. The glow = its attention/life force. Instantly recognizable in a grid, and **glow is a digital-native superpower** physical toys can't match.
-- **The generative rule:** each Lumin embodies a different **cozy ritual or calm vibe** (tea, reading, rain, candlelight, plants, lofi…), expressed through (a) its **glow color/palette** and (b) **one small prop**. This single rule can generate unlimited spirits and seasonal series — the Sonny-Angel "infinite variants" trick, but cozy-themed.
+- **The generative rule:** each Gloam embodies a different **cozy ritual or calm vibe** (tea, reading, rain, candlelight, plants, lofi…), expressed through (a) its **glow color/palette** and (b) **one small prop**. This single rule can generate unlimited spirits and seasonal series — the Sonny-Angel "infinite variants" trick, but cozy-themed.
 
 ## 3. Art style & palette
 - **Style:** soft, rounded, minimal features (two dot eyes + tiny mouth), thick-but-soft outlines, gentle gradients. Think "cozy night-light." Simple enough to stay **consistent across 12+ figures** and cheap to produce.
@@ -64,7 +64,7 @@ You pick **one active companion** that sits on your Home screen and **grows with
 Rarer spirits can have an extra 4th "Aura" stage later (v2) to reward chasing.
 
 ## 7. Naming conventions
-Short, single-syllable, evocative verbs/nouns (Steep, Wick, Lull). Easy to say, brandable, meme-friendly, trademark-searchable. Species name capitalized ("Lumins"); each spirit a proper noun.
+Short, single-syllable, evocative verbs/nouns (Steep, Wick, Lull). Easy to say, brandable, meme-friendly, trademark-searchable. Species name capitalized ("Gloams"); each spirit a proper noun.
 
 ## 8. Production guide (solo founder + AI tools)
 - Lock the **style guide first** (silhouette, palette, the 2-dot face, glow rules) so every spirit is consistent.
@@ -74,7 +74,7 @@ Short, single-syllable, evocative verbs/nouns (Steep, Wick, Lull). Easy to say, 
 - Render each spirit as layered assets (body / glow / prop / particles) so evolution stages and rarity effects are composable in-app, not 13×3 separate drawings.
 
 ## 9. How it threads into the app loop
-Complete focus session → **a Lumin is "drawn out"** (blind-box reveal, glow flares to its rarity) → added to Collection → set as **active companion** → it **evolves as your streak grows** → coins also buy more boxes + backgrounds. The reward, the collection, and the habit are one story: _your focus lights them up._
+Complete focus session → **a Gloam is "drawn out"** (blind-box reveal, glow flares to its rarity) → added to Collection → set as **active companion** → it **evolves as your streak grows** → coins also buy more boxes + backgrounds. The reward, the collection, and the habit are one story: _your focus lights them up._
 
 ## Sources
 See [blind-box-figure-strategy.md](blind-box-figure-strategy.md) for the underlying research (emotional IP, ugly/cute, series math, virtual-pet attachment, AI-copyright).

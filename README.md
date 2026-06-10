@@ -1,8 +1,8 @@
 # Gloam
 
-A cozy iOS screen-time app: block distracting apps to earn currency, open blind boxes of collectible glowing creatures (**Lumins**), and unlock backgrounds. Focus brings a dimmed little world back to life.
+A cozy iOS screen-time app: block distracting apps to earn currency, open blind boxes of collectible glowing creatures (**Gloams**), and unlock backgrounds. Focus brings a dimmed little world back to life.
 
-- **App name:** Gloam · **Creatures:** Lumins · **Audience:** 18–30
+- **App name:** Gloam · **Creatures:** Gloams · **Audience:** 18–30
 - **Platform:** native iOS (SwiftUI), iOS 16+ · local-first (Screen Time data never leaves the device)
 
 ## Repo structure

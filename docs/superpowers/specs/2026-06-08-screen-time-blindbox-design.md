@@ -1,6 +1,6 @@
 # Design Spec — "Gloam" (Screen-Time Blind-Box App)
 
-_App name: **Gloam** · collectible creatures: **Lumins**_
+_App name: **Gloam** · collectible creatures: **Gloams**_
 
 _Date: 2026-06-08 · Status: Draft for review_
 

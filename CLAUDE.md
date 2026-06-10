@@ -3,7 +3,7 @@
 Project context for AI coding agents. Read this before writing code.
 
 ## What this is
-**Gloam** — a cozy iOS screen-time app. The user blocks distracting apps for a focus session; **completing** a session earns coins. Coins open blind boxes of collectible glowing creatures called **Lumins** (rarity-tiered) and unlock backgrounds. Audience: 18–30. Tone: cozy, calm, non-punishing.
+**Gloam** — a cozy iOS screen-time app. The user blocks distracting apps for a focus session; **completing** a session earns coins. Coins open blind boxes of collectible glowing creatures called **Gloams** (rarity-tiered) and unlock backgrounds. Audience: 18–30. Tone: cozy, calm, non-punishing.
 
 ## Stack & architecture
 - **Native iOS, SwiftUI, iOS 16+.** No backend (local-first — see critical rules).
@@ -23,7 +23,7 @@ Project context for AI coding agents. Read this before writing code.
 5. Requires the **Family Controls Distribution entitlement** (configured in Xcode → Signing & Capabilities; requested from Apple separately).
 
 ## Core loop
-pick apps + duration → start session → apps shielded → session completes → award coins (+ streak + daily bonus, daily cap) → open blind box (weighted random) → Rive reveal → add Lumin to collection → set active companion (evolves with streak) → coins/IAP unlock backgrounds.
+pick apps + duration → start session → apps shielded → session completes → award coins (+ streak + daily bonus, daily cap) → open blind box (weighted random) → Rive reveal → add Gloam to collection → set active companion (evolves with streak) → coins/IAP unlock backgrounds.
 
 ## Data model (SwiftData entities)
 `Wallet` (coinBalance, streak) · `FocusSession` (start, plannedDuration, status, coinsAwarded) · `BlockProfile` (FamilyActivitySelection, duration) · `Collectible` (static catalog: id, name, rarity, riveAsset) · `OwnedCollectible` (count) · `Theme` · `AppState` (activeCompanionId, appliedThemeId).
@@ -32,8 +32,8 @@ pick apps + duration → start session → apps shielded → session completes �
 - `Gloam/` — the Xcode project (app source in `Gloam/Gloam/`)
 - `docs/superpowers/specs/2026-06-08-screen-time-blindbox-design.md` — **the design spec (source of truth)**
 - `00-MASTER-ROADMAP.md` — full plan, phases in order
-- `focus-spirits-character-bible.md` · `art-brief-hero-lumin-steep.md` · `figures-to-app-roadmap.md` · `blind-box-figure-strategy.md` — character/art detail
-- `app-name-shortlist.md` — naming (app = Gloam, creatures = Lumins)
+- `focus-spirits-character-bible.md` · `art-brief-hero-gloam-steep.md` · `figures-to-app-roadmap.md` · `blind-box-figure-strategy.md` — character/art detail
+- `app-name-shortlist.md` — naming (app = Gloam, creatures = Gloams)
 
 ## Build & test (run from repo root)
 ```bash

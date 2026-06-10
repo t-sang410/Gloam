@@ -6,7 +6,7 @@ _Date: 2026-06-08 · Solo founder + AI tools · Target: ship a validated iOS app
 - Work flows **top to bottom**, but four **tracks run in parallel**: 🛠 Build · 🎨 Art · ⚖️ Legal/Biz · 📣 Growth.
 - Each phase ends with a **GATE** — a yes/no you must clear before pouring more time/money in.
 - Time estimates assume part-time solo work with AI assistance. Rough total to launch: **~4–5 months** — and it maps neatly onto your move (see below).
-- Linked detail docs: [app spec](docs/superpowers/specs/2026-06-08-screen-time-blindbox-design.md) · [figure strategy](blind-box-figure-strategy.md) · [character bible](focus-spirits-character-bible.md) · [hero art brief](art-brief-hero-lumin-steep.md) · [figures→app roadmap](figures-to-app-roadmap.md).
+- Linked detail docs: [app spec](docs/superpowers/specs/2026-06-08-screen-time-blindbox-design.md) · [figure strategy](blind-box-figure-strategy.md) · [character bible](focus-spirits-character-bible.md) · [hero art brief](art-brief-hero-gloam-steep.md) · [figures→app roadmap](figures-to-app-roadmap.md).
 
 ---
 
@@ -17,9 +17,9 @@ You're an HK permanent resident, building this summer in HK, then moving to UBC 
 
 | When | Where / status | Do these phases |
 |---|---|---|
-| **Jun–Aug 2026** | HK, full-time, no permit limits | **Phases 0–5** — long-lead setup, validate demand, tech prototype, hero Lumin + Rive template, build the MVP loop, and **VALIDATE the loop.** Get to a proven core here. |
+| **Jun–Aug 2026** | HK, full-time, no permit limits | **Phases 0–5** — long-lead setup, validate demand, tech prototype, hero Gloam + Rive template, build the MVP loop, and **VALIDATE the loop.** Get to a proven core here. |
 | **Sept 2026** | Relocating to Vancouver | Buffer month — settle in, light work only, plug into UBC. |
-| **Fall term (Sept–Dec)** | UBC, ≤24h/week on business | **Phases 6–8** — mass-produce the 12 Lumins, build monetization + compliance, store listing + TestFlight beta (recruit testers on campus — they ARE your 18–30 demographic). |
+| **Fall term (Sept–Dec)** | UBC, ≤24h/week on business | **Phases 6–8** — mass-produce the 12 Gloams, build monetization + compliance, store listing + TestFlight beta (recruit testers on campus — they ARE your 18–30 demographic). |
 | **Winter break (late Dec–Jan)** | Full-time allowed | **Phase 9 — launch push** + kick off Phase 10 growth. |
 | **2027 terms / breaks** | UBC | Iterate during terms; do big pushes (new series, growth) on breaks. |
 
@@ -37,7 +37,7 @@ The whole point of Phase 0 is to start the clocks that you can't speed up later.
 **⚖️ Legal/Biz** (set up under Hong Kong while you're here — see situation section)
 - [ ] Enroll in **Apple Developer Program** ($99/yr) using your **HK Apple ID** — needed for everything. Set up your **HK bank account as the payout account** now, while you have easy access to HK banking. 
 - [ ] 🔑 **Request the Family Controls (Distribution) entitlement TODAY.** Submitted by the Account Holder. Approval takes ~4 days–4 weeks; it gates your launch. (Write a clear digital-wellbeing justification.)
-- [x] **Name chosen: app = "Gloam"**, creatures = "Lumins" (backup: **Wickle**). See [name shortlist](app-name-shortlist.md).
+- [x] **Name chosen: app = "Gloam"**, creatures = "Gloams" (backup: **Wickle**). See [name shortlist](app-name-shortlist.md).
 - [x] Secure the name: register **gloam.app / getgloam.com** (gloam.com likely taken); file **US trademark in software class (Nice 9/42)** — open there (existing "GLOAM" mark is vape-only); confirm no exact iOS app named Gloam before launch.
 - [x] Business entity: a **sole proprietorship under HK** is fine to start (or stay personal until revenue). Consider an **HK company** later if revenue grows. Keep it HK-based to avoid tangling app income with your Canadian study-permit status.
 - [x] Buy the **domain** for your landing page.
@@ -56,7 +56,7 @@ Don't build for months on an unproven idea.
 
 **📣 Growth**
 - [ ] Build a one-page **landing page** (concept + "cozy creatures you earn by focusing") with an email/waitlist signup.
-- [ ] Post the concept (mockup of a Lumin + the hook) on **TikTok, Reddit (r/productivity, r/digitalminimalism), X**. Watch for save/share/comment signal.
+- [ ] Post the concept (mockup of a Gloam + the hook) on **TikTok, Reddit (r/productivity, r/digitalminimalism), X**. Watch for save/share/comment signal.
 - [ ] DM/interview **10–15 target users (18–30)**: do they currently pay for screen-time apps? Would the collectible hook make them stick?
 
 **GATE 1 (go/no-go):** meaningful signal — e.g., a few hundred waitlist signups OR one post with strong organic traction OR clear "I'd use this" from interviews. Weak signal → pivot the hook before building.
@@ -79,7 +79,7 @@ Follow [figures→app roadmap](figures-to-app-roadmap.md) Stages 0–3.
 - [ ] Build the **Rive template** (idle + glow + Spark/Glow/Radiant state machine + reusable reveal).
 - [ ] ⚖️ Once the hero design is locked, **file a trademark** for the app + species name.
 
-**GATE 3:** one Lumin, fully animated, that you're proud of, plus a style guide that makes the other 12 a copy-paste job.
+**GATE 3:** one Gloam, fully animated, that you're proud of, plus a style guide that makes the other 12 a copy-paste job.
 
 ---
 
@@ -91,12 +91,12 @@ Build the [app spec](docs/superpowers/specs/2026-06-08-screen-time-blindbox-desi
 - [ ] **Session flow**: pick apps → set duration → start → shield → completion detection → **award coins** (+ streak + daily bonus, with daily cap).
 - [ ] **Custom shield screen** (ShieldConfiguration) — "Focus active, come back to earn your reward."
 - [ ] **Blind-box**: weighted random draw → Rive reveal → add to collection → duplicate→shards.
-- [ ] **Active companion** on Home: render the Lumin's Rive, drive evolution from current streak.
+- [ ] **Active companion** on Home: render the Gloam's Rive, drive evolution from current streak.
 - [ ] **Collection gallery**: owned + silhouettes of un-owned (the chase).
 - [ ] **Themes/backgrounds**: unlock + apply.
 - [ ] Wire in **Steep + 2–3 placeholders** (don't need all 13 yet).
 
-**GATE 4:** the full loop runs end-to-end on a real device with the hero Lumin.
+**GATE 4:** the full loop runs end-to-end on a real device with the hero Gloam.
 
 ---
 
@@ -111,11 +111,11 @@ Build the [app spec](docs/superpowers/specs/2026-06-08-screen-time-blindbox-desi
 
 ## PHASE 6 — Mass-produce content (Weeks 10–13, 🎨 parallel)
 Follow [figures→app roadmap](figures-to-app-roadmap.md) Stages 6–7.
-- [ ] Produce the other **12 Lumins** (incl. secret Lull), each base + 3 stages, via character-sheet `--cref` + style guide; human-clean.
+- [ ] Produce the other **12 Gloams** (incl. secret Lull), each base + 3 stages, via character-sheet `--cref` + style guide; human-clean.
 - [ ] Set review: rarities read at a glance; cohesive set.
 - [ ] Drop art into the Rive template; export.
 - [ ] Produce the **background/theme** art set.
-- [ ] Fill out `lumins.json` (full catalog + odds + thresholds).
+- [ ] Fill out `gloams.json` (full catalog + odds + thresholds).
 
 **GATE 6:** full Series 1 + themes integrated and on-device.
 
@@ -138,8 +138,8 @@ Follow [figures→app roadmap](figures-to-app-roadmap.md) Stages 6–7.
 
 ## PHASE 8 — Store listing + Beta (Weeks 13–16)
 **📣 Growth / 🛠 Build**
-- [ ] **App Store Connect** listing: name, subtitle, **keywords (ASO)**, description, **screenshots** (show a Radiant Lumin + the unboxing), preview video.
-- [ ] Design an **app icon** (your hero Lumin is a strong candidate).
+- [ ] **App Store Connect** listing: name, subtitle, **keywords (ASO)**, description, **screenshots** (show a Radiant Gloam + the unboxing), preview video.
+- [ ] Design an **app icon** (your hero Gloam is a strong candidate).
 - [ ] **TestFlight beta** with your waitlist (aim 50–200 testers). Collect crash/feedback; fix top issues. **Recruit on the UBC campus** — students are your exact 18–30 demographic; also pitch to **e@UBC / Venture Mentoring Service** for feedback + mentorship.
 - [ ] Confirm the **entitlement is approved** (chase Apple if still pending — it's required to ship).
 
@@ -158,7 +158,7 @@ Follow [figures→app roadmap](figures-to-app-roadmap.md) Stages 6–7.
 
 ## PHASE 10 — Post-launch: retain, grow, iterate (ongoing)
 - [ ] Watch **D1/D7/D30 retention** + completion rate as your north stars. A wellbeing app lives or dies on retention.
-- [ ] **Content cadence:** drop a **new seasonal Lumin series** every 4–8 weeks (built-in FOMO + re-engagement) — your art pipeline makes this cheap now.
+- [ ] **Content cadence:** drop a **new seasonal Gloam series** every 4–8 weeks (built-in FOMO + re-engagement) — your art pipeline makes this cheap now.
 - [ ] **Growth loops:** shareable Radiant/streak cards, "share your collection," referral.
 - [ ] Iterate monetization (subscription price tests, theme drops).
 - [ ] Only **add a backend** if you need cross-device sync / leaderboards / social — and keep Screen Time usage data on-device regardless.
