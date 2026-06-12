@@ -8,9 +8,9 @@ This page exists to answer **GATE 1: do strangers want this enough to give an em
 ---
 
 ## STAGE 1 — Decisions before building · ~1 hour
-- [ ] 1.1 **Domain live:** point **gloam.app** (already on your Phase 0 list) at the page. A waitlist on a real domain converts better than `*.framer.website`.
-- [ ] 1.2 **Pick a no-code builder — don't hand-code this.** Framer (best animation/glow effects, free tier) or Carrd ($19/yr, fastest). You're testing demand, not engineering. Half a day max to ship v1.
-- [ ] 1.3 **Pick the email collector:** the builder's built-in form → a waitlist tool (Framer's form + Mailerlite/Loops free tier, or just a Tally form). Must support: email storage, export, and an automated welcome email.
+- [x] 1.1 **Domain:** **gloamapp.com** (secured). Point it at the deployed page — a waitlist on a real domain converts better than a `*.vercel.app` URL.
+- [ ] 1.2 **Build it in code with Claude (decided).** One static page: plain HTML/CSS/JS or Vite + Tailwind — no framework needed for a single scroll. Design + iterate with Claude Code, deploy free on **Vercel / Netlify / Cloudflare Pages** with gloamapp.com as the custom domain. Timebox unchanged: **~2 days to live** — code gives you full control of the glow aesthetic, but don't let polish delay the demand test.
+- [ ] 1.3 **Pick the email collector** (coded page → you need a form backend, not a builder form): **Buttondown / Loops / MailerLite** (free tiers, give you a POST endpoint or embed, handle storage + export + automated welcome email) — or a **Tally form embed** as the zero-code fallback. Don't store emails yourself (no backend, no GDPR headache).
 - [ ] 1.4 **Decide the incentive** for signing up now (pick one):
   - "Founding flock" — first 500 emails get an **exclusive founding-member Gloam** (or early-bird skin) at launch ⭐ recommended: on-brand, free to promise, creates urgency.
   - Early access / TestFlight priority.
@@ -45,7 +45,7 @@ The page is ONE scroll, dark like the art (the page itself should feel like a Gl
 - [ ] 4.1 **Analytics:** Plausible ($9/mo) or the builder's built-in. You need: visitors, signup conversion %, traffic source.
 - [ ] 4.2 **UTM-tag every link you post** (`?utm_source=tiktok` / `reddit` / `x`) so you learn *which channel* produces believers — that's Phase 10 intel, free.
 - [ ] 4.3 **Define the numbers before launching** (so you can't rationalize after): GATE 1 pass = **300+ signups in ~3 weeks** OR **≥25% conversion from any single channel** OR one organically viral post (>50k views with strong saves/comments). Weak everything → rework the hook before building more app.
-- [ ] 4.4 Optional: A/B the headline (Framer can; or just swap weekly and compare conversion).
+- [ ] 4.4 Optional: A/B the headline (trivial in code — random variant + log it as a Plausible custom event; or just swap weekly and compare conversion).
 
 ## STAGE 5 — Drive traffic (the page does nothing alone) · ongoing, per master roadmap Phase 1
 - [ ] 5.1 **TikTok/Reels/Shorts:** post the art + hook ("I'm building an app where focusing hatches these…"); building-in-public + creature reveals. The approved art (knit/moss/sprout) is your content.
@@ -64,4 +64,4 @@ The page is ONE scroll, dark like the art (the page itself should feel like a Gl
 - ❌ Anything that delays shipping past ~2 days of work
 
 ## Definition of done
-Page live on gloam.app, loads fast on a phone, one clear CTA wired to a list that sends a welcome email, analytics counting, OG card pretty, first posts published with UTM links. Then it's a numbers game → GATE 1.
+Page live on **gloamapp.com**, loads fast on a phone, one clear CTA wired to a list that sends a welcome email, analytics counting, OG card pretty, first posts published with UTM links. Then it's a numbers game → GATE 1.

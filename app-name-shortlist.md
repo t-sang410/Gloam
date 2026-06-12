@@ -43,7 +43,7 @@ _Also-rans worth a look: **Tend** (gentle, but generic), **Emberly**, **Glimmerl
 - ⚠️ **USPTO "GLOAM"** trademark exists **only for vape/tobacco** (different class) — should NOT block a software-class mark.
 
 ### Action items to secure the name
-- [ ] Register a domain — `gloam.com` likely taken → use **gloam.app / getgloam.com / playgloam.com**.
+- [x] Register a domain — done: **gloamapp.com**.
 - [ ] File US trademark in **software class (Nice 9 / 42)**; confirm it's open there.
 - [ ] App Store listing: name **Gloam** + keyword-rich subtitle ("Focus & Collect Cozy Spirits").
 - [ ] Confirm no exact iOS "Gloam" before launch; if conflict, fall back to **Wickle**.

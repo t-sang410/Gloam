@@ -38,7 +38,7 @@ The whole point of Phase 0 is to start the clocks that you can't speed up later.
 - [ ] Enroll in **Apple Developer Program** ($99/yr) using your **HK Apple ID** — needed for everything. Set up your **HK bank account as the payout account** now, while you have easy access to HK banking. 
 - [ ] 🔑 **Request the Family Controls (Distribution) entitlement TODAY.** Submitted by the Account Holder. Approval takes ~4 days–4 weeks; it gates your launch. (Write a clear digital-wellbeing justification.)
 - [x] **Name chosen: app = "Gloam"**, creatures = "Gloams" (backup: **Wickle**). See [name shortlist](app-name-shortlist.md).
-- [x] Secure the name: register **gloam.app / getgloam.com** (gloam.com likely taken); file **US trademark in software class (Nice 9/42)** — open there (existing "GLOAM" mark is vape-only); confirm no exact iOS app named Gloam before launch.
+- [x] Secure the name: domain registered — **gloamapp.com**; file **US trademark in software class (Nice 9/42)** — open there (existing "GLOAM" mark is vape-only); confirm no exact iOS app named Gloam before launch.
 - [x] Business entity: a **sole proprietorship under HK** is fine to start (or stay personal until revenue). Consider an **HK company** later if revenue grows. Keep it HK-based to avoid tangling app income with your Canadian study-permit status.
 - [x] Buy the **domain** for your landing page.
 - [x] 📌 **Flag for the fall:** before earning meaningful revenue in Canada, consult a **cross-border (HK↔Canada) tax advisor** and **UBC International Student Advising** re: tax residency + study-permit work rules.

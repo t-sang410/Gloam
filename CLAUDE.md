@@ -51,7 +51,7 @@ Screen Time / blocking features must be verified on a **real device**, not the S
 - SwiftUI-first; match the existing file's style, naming, and structure.
 - Small, focused files with one clear responsibility.
 - Don't add a backend, networking for usage data, or third-party deps without a clear reason.
-- Bundle ID base: `app.gloam` (reverse-DNS of the gloam.app domain).
+- Bundle ID base: `com.gloamapp` (reverse-DNS of the gloamapp.com domain — matches the Xcode project).
 
 ## Status
 Phase 0 complete (Xcode + repo + GitHub done). Next: **Phase 2** — a real-device prototype proving authorize → shield an app → timed session → completion callback fires. Build the smallest thing that proves the reward trigger before building UI.
