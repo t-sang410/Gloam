@@ -9,14 +9,37 @@ This page exists to answer **GATE 1: do strangers want this enough to give an em
 
 ## STAGE 1 — Decisions before building · ~1 hour
 - [x] 1.1 **Domain:** **gloamapp.com** (secured). Point it at the deployed page — a waitlist on a real domain converts better than a `*.vercel.app` URL.
-- [ ] 1.2 **Build it in code with Claude (decided).** One static page: plain HTML/CSS/JS or Vite + Tailwind — no framework needed for a single scroll. Design + iterate with Claude Code, deploy free on **Vercel / Netlify / Cloudflare Pages** with gloamapp.com as the custom domain. Timebox unchanged: **~2 days to live** — code gives you full control of the glow aesthetic, but don't let polish delay the demand test.
+- [x] 1.2 **Build it in code with Claude (decided).** One static page: plain HTML/CSS/JS or Vite + Tailwind — no framework needed for a single scroll. Design + iterate with Claude Code, deploy free on **Vercel / Netlify / Cloudflare Pages** with gloamapp.com as the custom domain. Timebox unchanged: **~2 days to live** — code gives you full control of the glow aesthetic, but don't let polish delay the demand test.
 - [ ] 1.3 **Pick the email collector** (coded page → you need a form backend, not a builder form): **Buttondown / Loops / MailerLite** (free tiers, give you a POST endpoint or embed, handle storage + export + automated welcome email) — or a **Tally form embed** as the zero-code fallback. Don't store emails yourself (no backend, no GDPR headache).
 - [ ] 1.4 **Decide the incentive** for signing up now (pick one):
   - "Founding flock" — first 500 emails get an **exclusive founding-member Gloam** (or early-bird skin) at launch ⭐ recommended: on-brand, free to promise, creates urgency.
   - Early access / TestFlight priority.
 
+## STAGE 1.5 — Copy-paste prompt for Claude design
+Paste this into Claude (attach **steep.png, knit.png, moss.png, sprout.png** with it), then iterate visually. It encodes the whole Stage 2–3 spec, so a good first draft covers most of the checklist:
+
+> Build me a single-page landing site as one static HTML file (embedded CSS + minimal JS, no framework, no build step) for **Gloam**, a cozy iOS screen-time app launching soon. The page's only goal is waitlist email signups.
+>
+> **The product:** Gloam blocks your distracting apps; every focus session you complete draws out a tiny glowing collectible creature (a "Gloam") for your collection — blind-box style. Keeping a daily streak makes your companion evolve and glow brighter (Spark → Glow → Radiant); breaking a streak only dims it, never kills it. Cozy and non-punishing, for 18–30 year olds into the lofi/soft-life aesthetic.
+>
+> **Look & feel — the page must feel like the attached art:** near-black warm background (deep brown-black, subtle vignette), the creatures as the only light sources, soft amber/warm glow accents (CSS radial gradients + blur, gentle pulse animation), generous whitespace, rounded shapes, a soft friendly sans-serif (e.g. Nunito or Quicksand from Google Fonts). Calm and dreamy, never neon, never corporate. Subtle floating light-mote particles in the hero are welcome; keep them slow and sparse.
+>
+> **Page structure (one scroll):**
+> 1. **Hero (must fit one phone screen):** big creature image (I'll attach `steep.png` — placeholder `<img>` with that filename), headline "Put your phone down. Light a little life up.", subline "Gloam blocks your distracting apps — every focus session you complete draws out a tiny glowing creature for your collection.", then ONE email input + button labeled "Join the founding flock", with microcopy under it: "First 500 get an exclusive founding Gloam at launch." No nav bar, no other links above the fold.
+> 2. **How it works — 3 illustrated steps:** ① Choose apps to hush + a focus length ② Finish your session — your streak grows ③ Open a blind box, meet your new Gloam. (Simple CSS phone-frame mockups or numbered cards; no fake screenshots.)
+> 3. **The collection tease:** a row with the 4 named creatures (`steep.png` "Steep — warm tea", `knit.png` "Knit — blanket cozy", `moss.png` "Moss — forest quiet", `sprout.png` "Sprout — new beginnings") followed by 3–4 dark "?" silhouette cards and the line "Series 1: thirteen Gloams. One is secret."
+> 4. **Evolution strip:** Spark → Glow → Radiant shown as the same creature growing brighter (CSS glow intensity on one image is fine), with copy: "Keep your streak and your companion grows brighter. Break it, and they just dim — never die. Gloam doesn't punish."
+> 5. **One differentiator line, centered, large:** "No guilt graphs. No dead trees. Just a little world that lights up when you put your phone down."
+> 6. **Second email CTA** (same form), then a minimal footer: "© 2026 Gloam · Privacy · hello@gloamapp.com".
+>
+> **Technical requirements:** mobile-first (most traffic is TikTok/Reddit on phones); the email form should POST to a placeholder endpoint constant at the top of the JS (I'll wire in Buttondown/MailerLite later) and on success swap to a thank-you state: "Your spot's saved. Gloams come out faster in groups — send a friend:" with a copy-link button. Include full Open Graph + Twitter card meta tags (title "Gloam — focus & collect cozy creatures", description = the subline, image `og.png` placeholder). Semantic HTML, `loading="lazy"` on below-fold images, no external JS libraries, honor `prefers-reduced-motion`. Title tag: "Gloam — focus & collect cozy creatures".
+>
+> **Don't include:** nav menus, multiple pages, pricing, app-store badges, fake testimonials/logos, cookie banners, or bright/saturated colors.
+
+After the first draft, iterate in this order: hero glow quality → mobile layout → particle subtlety. Resist adding sections.
+
 ## STAGE 2 — Page content, top to bottom · ~half a day
-The page is ONE scroll, dark like the art (the page itself should feel like a Gloam scene — dim room, soft glow accents).
+The page is ONE scroll, dark like the art (the page itself should feel like a Gloam scene — dim room, soft glow accents). **(If you used the Stage 1.5 prompt, treat this stage as the review checklist for what Claude produced.)**
 
 **Above the fold (visitors decide in ~5 seconds):**
 - [ ] 2.1 **Hero visual:** your best creature art — Steep (or sprout.png until Steep's closed-eyes final exists), glowing on the dark background. The art IS the pitch; make it big.
