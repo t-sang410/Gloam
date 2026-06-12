@@ -55,7 +55,7 @@ The whole point of Phase 0 is to start the clocks that you can't speed up later.
 Don't build for months on an unproven idea.
 
 **📣 Growth**
-- [ ] Build a one-page **landing page** (concept + "cozy creatures you earn by focusing") with an email/waitlist signup.
+- [ ] Build a one-page **landing page** (concept + "cozy creatures you earn by focusing") with an email/waitlist signup — follow the [landing page checklist](landing-page-checklist.md).
 - [ ] Post the concept (mockup of a Gloam + the hook) on **TikTok, Reddit (r/productivity, r/digitalminimalism), X**. Watch for save/share/comment signal.
 - [ ] DM/interview **10–15 target users (18–30)**: do they currently pay for screen-time apps? Would the collectible hook make them stick?
 
