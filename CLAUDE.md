@@ -8,12 +8,12 @@ Project context for AI coding agents. Read this before writing code.
 ## Stack & architecture
 - **Native iOS, SwiftUI, iOS 16+.** No backend (local-first — see critical rules).
 - **Persistence:** SwiftData in an **App Group** shared container.
-- **Character animation:** Rive (state machines drive the Spark→Glow→Radiant evolution).
+- **Character rendering:** real-time **3D** — **SceneKit** (iOS 16+ compatible) or **RealityKit / `RealityView`** (iOS 18+; bump the min target if you go RealityView-in-window). Models are authored via **Meshy** (AI image→3D) + **Blender** cleanup, exported **GLB→USDZ**. The active companion is **spinnable** (drag-to-rotate). Spark→Glow→Radiant evolution = material **emission** intensity + scale; eyes / blink / "savor" beat = **blendshapes** + a light armature idle. Optional pre-rendered **turntable** PNG sequence as a low-end fallback / 2D-screen asset. (Rive/2D retained only for UI flourishes, if at all.)
 - **Three targets** (to be created as the app grows):
   1. `Gloam` — main app (all UI + economy logic)
   2. DeviceActivityMonitor extension — applies/removes the shield, records session completion to the shared store
   3. ShieldConfiguration extension — custom shield screen UI
-- **Frameworks:** FamilyControls, ManagedSettings, DeviceActivity, StoreKit 2 (later).
+- **Frameworks:** FamilyControls, ManagedSettings, DeviceActivity, **SceneKit / RealityKit, Model I/O** (3D companion), StoreKit 2 (later).
 
 ## ⚠️ Critical rules (non-obvious — do not violate)
 1. **Screen Time APIs do NOT work in the iOS Simulator.** Blocking, shields, and DeviceActivity callbacks only run on a **real device**. Don't conclude a feature works from a Simulator run.
@@ -23,16 +23,17 @@ Project context for AI coding agents. Read this before writing code.
 5. Requires the **Family Controls Distribution entitlement** (configured in Xcode → Signing & Capabilities; requested from Apple separately).
 
 ## Core loop
-pick apps + duration → start session → apps shielded → session completes → award coins (+ streak + daily bonus, daily cap) → open blind box (weighted random) → Rive reveal → add Gloam to collection → set active companion (evolves with streak) → coins/IAP unlock backgrounds.
+pick apps + duration → start session → apps shielded → session completes → award coins (+ streak + daily bonus, daily cap) → open blind box (weighted random) → 3D reveal → add Gloam to collection → set active companion (spinnable; evolves with streak) → coins/IAP unlock backgrounds.
 
 ## Data model (SwiftData entities)
-`Wallet` (coinBalance, streak) · `FocusSession` (start, plannedDuration, status, coinsAwarded) · `BlockProfile` (FamilyActivitySelection, duration) · `Collectible` (static catalog: id, name, rarity, riveAsset) · `OwnedCollectible` (count) · `Theme` · `AppState` (activeCompanionId, appliedThemeId).
+`Wallet` (coinBalance, streak) · `FocusSession` (start, plannedDuration, status, coinsAwarded) · `BlockProfile` (FamilyActivitySelection, duration) · `Collectible` (static catalog: id, name, rarity, modelAsset [USDZ]) · `OwnedCollectible` (count) · `Theme` · `AppState` (activeCompanionId, appliedThemeId).
 
 ## Project layout
 - `Gloam/` — the Xcode project (app source in `Gloam/Gloam/`)
 - `docs/superpowers/specs/2026-06-08-screen-time-blindbox-design.md` — **the design spec (source of truth)**
 - `00-MASTER-ROADMAP.md` — full plan, phases in order
 - `focus-spirits-character-bible.md` · `art-brief-hero-gloam-steep.md` · `figures-to-app-roadmap.md` · `blind-box-figure-strategy.md` — character/art detail
+- `3d-art-pipeline-guide.md` — **step-by-step Midjourney → Meshy → Blender → USDZ guide** (beginner; how to model each Gloam consistently) · `artist-commission-brief.md` — Plan A (DIY) / Plan B (hire a 3D artist)
 - `app-name-shortlist.md` — naming (app = Gloam, creatures = Gloams)
 
 ## Build & test (run from repo root)

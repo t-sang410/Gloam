@@ -5,7 +5,7 @@ _Date: 2026-06-09 · Source of truth for the Series 1 look. Derived from the 3 a
 ## ⚠️ What changed vs. the original art brief
 The brief specified flat **2.5D illustration**. The three approved picks are instead a **soft 3D render** look: squishy, tactile, photographic — closer to a real Smiski-style vinyl toy shot in a dark room. This is now the target style.
 
-**Production note (carry-over, still applies):** the brief avoided 3D because it's harder to keep consistent and to animate in Rive. Keep this render style for **concept art, blind-box reveal art, and marketing**; when the human illustrator finalizes assets, they'll need to translate it into layered, animatable form. Flag this trade-off to the illustrator.
+**Production note (updated 2026-06-25 — the look is now literal):** the Gloams are built as **real 3D models**, so this soft-3D-render look is the actual target, not a 2D fake. The approved picks + the per-character concept art now serve as **input images for Meshy (AI image→3D)**, refined in **Blender**, and shipped as 3D (see **3D production rules** below). This is what unlocks the spinnable companion. Rive/2D is no longer the character pipeline.
 
 ## The look in one sentence
 A tiny, squishy, palm-sized creature that **glows from within like a night-light**, photographed in a dark cozy room — warm light pooling on the ground beneath it.
@@ -15,14 +15,23 @@ A tiny, squishy, palm-sized creature that **glows from within like a night-light
 ## Core style rules (every Gloam)
 
 ### 1. Body & silhouette
-- Rounded **dumpling/blob**, wider than tall, sitting directly on the ground plane. No neck, no limbs beyond tiny nub arms (Knit) or none at all (Moss, Sprout).
+- Rounded **dumpling/blob**, wider than tall, sitting directly on the ground plane. No neck, no limbs beyond tiny nub arms (Knit) or none at all (Moss, Sprout). _(Secret exception: **Lull** sleeps in a tiny bed rather than on the bare ground.)_
 - Soft 3D render with **matte, tactile, squishy-looking material** — reads like something you could pick up and squeeze. No gloss, no hard plastic sheen.
 - **Subsurface scattering is the signature:** the body is translucent and lit from inside, brightest at the center/top, gently falling off at the edges. The creature IS the light source of the scene.
 
 ### 2. Face
-The face **vocabulary** is fixed; the **expression** is per-character.
+The face **vocabulary** is fixed; the **resting expression** is open-eyed by default, with each character's ritual look expressed as an animated beat.
 - **Fixed vocabulary:** simple dot eyes + tiny mouth + soft blush cheeks. That's the whole face — no eyebrows, no teeth, no big anime eyes. Blush is an airbrushed oval under each eye — rosy pink on warm bodies, warm peach on cool/green bodies.
-- **Expression varies per character** and should express its ritual: Steep's eyes gently closed savoring warmth, Page's looking down at its book, Hum's closed vibing to music, Dawn's half-open just waking, Moss with a soft neutral pout, Knit and Sprout with open dot eyes and a tiny smile, Lull fully asleep.
+- **Eyes are OPEN by default** (soft, simple dots, gently present) for every Gloam. The creature reads as *present and aware* at rest — better for a companion that lives on your Home screen. **Exception — identity-sleepers:** **Lull** (the secret "3am sleep" creature) stays **fully asleep** — closed eyes are its whole concept; **Hum** (vibing to lofi) may keep a closed "vibing" default — decide at Phase 6 when it's drawn.
+- **Each character's ritual look is an *ambient beat*, not the resting pose.** The cozy closed/downcast moment plays on the idle loop (the "savor" beat — see [figures-to-app-roadmap.md](figures-to-app-roadmap.md) STAGE 3), then returns to open eyes:
+  - **Steep** — soft open eyes at rest; gently closes to savor his tea as his ambient beat.
+  - **Page** — open at rest; glances down at its book as its beat.
+  - **Hum** — open at rest; closes to vibe to the music (or keep closed as its default — Phase 6 call).
+  - **Dawn** — open at rest; half-closes as if drifting, "just waking."
+  - **Moss** — open dot eyes, soft neutral; gentle blink.
+  - **Knit, Sprout** — open dot eyes and a tiny smile (already open).
+  - **Lull** (secret) — **fully asleep, always**, in tiny pajamas + nightcap tucked into a small bed (its special "unique form" — see §1/§3 exceptions).
+- **Eyes need three states** — `eyes_open` (default), `eyes_closed` (savor), `eyes_half` (mid-blink) — authored as **face blendshapes** (see 3D production rules below) so the face can blink and play the savor beat.
 - **The constraint is the mood, not the shape:** every expression must land in the serene → sleepy → quietly pleased range. Nothing loud, goofy, surprised, or sad.
 
 ### 3. The one-prop / one-texture rule
@@ -30,7 +39,7 @@ Each Gloam gets exactly ONE identity feature, kept small:
 - **Knit** → knit-band "sweater" around the lower body + a yarn ball beside it (prop sits on the ground, touching the body).
 - **Sprout** → a single two-leaf seedling growing from the top of the head.
 - **Moss** → no prop; instead a **body texture** (mossy speckled patches) + glowing spore particles.
-So the rule is: **one prop OR one body texture, never both, never more.**
+So the rule is: **one prop OR one body texture, never both, never more.** _(Secret exception: **Lull** has a plain white body but stacks bed + blanket + star-and-moon pajamas + nightcap — a deliberate "unique form" only the secret chase character gets.)_
 
 ### 4. Glow & lighting
 - The room is **dark**: deep brown-black or olive-black background with a soft vignette, nothing readable in it (faint bokeh at most).
@@ -48,6 +57,18 @@ So the rule is: **one prop OR one body texture, never both, never more.**
 - **Body:** warm muted neutral as the base — cream, oat, blush-pink, pale sage. Saturation low.
 - **Accent:** one signature glow color per Gloam (per the character bible roster).
 - **Background:** near-black with a hint of the accent color bleeding into it.
+
+---
+
+## 3D production rules (Meshy → Blender → iOS)
+The Gloams are **real 3D models**. The silhouette / palette / face rules above still hold — now expressed in 3D.
+- **Pipeline:** clean concept image (front + ¾, plain background) → **Meshy image→3D** (A-pose/T-pose, PBR + **emission** on, Remesh to budget) → **Blender** cleanup / retopo / resculpt / texture / rig → **GLB → Reality Converter → USDZ**. Substantial Blender work is required (quality **and** copyright authorship).
+- **Poly budget:** mobile-friendly, target **~10–40k tris** per Gloam (Remesh down — they're tiny on-screen).
+- **Glow = emission, not painted light:** the "lit from within night-light" look is a **PBR emission map** + a soft (faux) subsurface material. The inner glow brightens with evolution via emission intensity, not a separate glow layer.
+- **Rig for expression:** **blendshapes / shape keys** for `eyes_open` / `eyes_closed` / `eyes_half` + mouth (the open-eyes default + blink + savor beat); a light **armature** for the breathing idle. Animations must ride the rig/blendshapes to survive USDZ export.
+- **Evolution (Spark / Glow / Radiant):** ONE model driven by **emission intensity + scale + particle toggles** from `streakLevel` — not three separate models.
+- **Turntable fallback:** from the same model, render a **360° PNG sequence** for 2D screens and as a low-end spin fallback.
+- **Lull (secret) in 3D:** the bed + star-and-moon pajamas + nightcap become actual 3D props/mesh; default blendshape = eyes closed (asleep). Still the one identity-sleeper and the deliberate silhouette/one-prop exception.
 
 ---
 

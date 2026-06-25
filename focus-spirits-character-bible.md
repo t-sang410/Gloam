@@ -16,7 +16,7 @@ The thing that makes IP win is **one recognizable silhouette + one repeatable ru
 - **The generative rule:** each Gloam embodies a different **cozy ritual or calm vibe** (tea, reading, rain, candlelight, plants, lofi…), expressed through (a) its **glow color/palette** and (b) **one small prop**. This single rule can generate unlimited spirits and seasonal series — the Sonny-Angel "infinite variants" trick, but cozy-themed.
 
 ## 3. Art style & palette
-- **Style:** soft, rounded, minimal features (two dot eyes + tiny mouth), thick-but-soft outlines, gentle gradients. Think "cozy night-light." Simple enough to stay **consistent across 12+ figures** and cheap to produce.
+- **Style:** soft, rounded, minimal features (two dot eyes + tiny mouth), thick-but-soft outlines, gentle gradients. Think "cozy night-light." Simple enough to stay **consistent across 12+ figures** and cheap to produce. **Eyes are open by default** (present, content); each Gloam's ritual closed/downcast look is an animated "savor" beat, not the resting face — **except identity-sleepers** (Lull stays fully asleep). See [gloam-style-reference.md](gloam-style-reference.md) §2.
 - **Master palette:** warm muted neutrals (cream, sand, dusty rose) as the base body; each spirit gets ONE **signature accent glow** color. Keep saturation low/cozy, not neon.
 - **Lighting is the brand:** everything glows softly against a dim background. Higher rarity = richer, animated light.
 
@@ -28,7 +28,7 @@ Rarity is expressed through **how alive the light is**, not just recolors — ex
 | Common | 60% | single-color soft glow, static prop, gentle breathing animation |
 | Rare | 27% | two-tone glow, small animated prop, subtle floating particles |
 | Epic | 10% | animated aura, ambient sound, background tint reacts to the spirit |
-| Secret | 3% | unique form + signature effect (e.g., starfield body, aurora aura) — the chase |
+| Secret | 3% | unique form + signature effect (e.g., Lull asleep in star-and-moon pajamas in a tiny bed) — the chase |
 
 Series structure: **12 standard + 1 secret** (Pop Mart's proven shape). Secret is hidden/unannounced in-app until first pulled.
 
@@ -47,7 +47,7 @@ Series structure: **12 standard + 1 secret** (Pop Mart's proven shape). Secret i
 | 10 | **Frost** | winter stillness | pale-blue shimmer | Rare |
 | 11 | **Tide** | ocean breathing | animated wave aura | Epic |
 | 12 | **Aurora** | northern lights | color-shifting aura | Epic |
-| ★ | **Lull** _(secret)_ | 3am quiet / sleep | indigo starfield body, twinkles | Secret |
+| ★ | **Lull** _(secret)_ | 3am quiet / sleep | white body in **dark-blue star-and-moon pajamas + nightcap, asleep in a tiny bed**, soft silvery-indigo glow (special "unique form") | Secret |
 
 Future series rotate the same rule for FOMO: "Seasons," "Stargazing," "Café," zodiac, holiday drops.
 
@@ -67,11 +67,11 @@ Rarer spirits can have an extra 4th "Aura" stage later (v2) to reward chasing.
 Short, single-syllable, evocative verbs/nouns (Steep, Wick, Lull). Easy to say, brandable, meme-friendly, trademark-searchable. Species name capitalized ("Gloams"); each spirit a proper noun.
 
 ## 8. Production guide (solo founder + AI tools)
-- Lock the **style guide first** (silhouette, palette, the 2-dot face, glow rules) so every spirit is consistent.
-- **AI for ideation/sketches → human illustrator finalizes the hero spirits.** Reason: (1) pure-AI art isn't US-copyrightable, and these characters are your core IP; (2) AI can't hold character consistency across 12 figures. Human authorship fixes both.
+- Lock the **style guide first** (silhouette, palette, the 2-dot face — **open-eyed by default**, with a shared blink + "savor" beat for the ritual look — glow rules) so every spirit is consistent.
+- **AI concept → 3D model (Meshy) → human authoring in Blender** (or a 3D character artist). The reason still holds: (1) pure-AI output isn't copyrightable (*Thaler v. Perlmutter*, affirmed 2026) and these characters are your core IP — **substantial Blender work is what makes them ownable**; (2) keeping one character consistent across the series needs a human hand. See [artist-commission-brief.md](artist-commission-brief.md) (Plan A DIY / Plan B hire).
 - **Trademark** the species name, app name, and logo.
 - Build **Series 1 (12 + 1 secret) only**, validate pull/collection/evolution behavior in beta, then expand.
-- Render each spirit as layered assets (body / glow / prop / particles) so evolution stages and rarity effects are composable in-app, not 13×3 separate drawings.
+- Build each spirit as **one rigged 3D model**: clean mesh + PBR + an **emission map** for the glow, **face blendshapes** (eyes open/closed/half + mouth) for the blink + savor beat, and a light armature idle. Evolution (Spark/Glow/Radiant) is **emission + scale + particle toggles** on that one model, not separate drawings; export **USDZ** (+ a turntable render for 2D screens).
 
 ## 9. How it threads into the app loop
 Complete focus session → **a Gloam is "drawn out"** (blind-box reveal, glow flares to its rarity) → added to Collection → set as **active companion** → it **evolves as your streak grows** → coins also buy more boxes + backgrounds. The reward, the collection, and the habit are one story: _your focus lights them up._

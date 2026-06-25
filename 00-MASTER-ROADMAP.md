@@ -17,7 +17,7 @@ You're an HK permanent resident, building this summer in HK, then moving to UBC 
 
 | When | Where / status | Do these phases |
 |---|---|---|
-| **Jun–Aug 2026** | HK, full-time, no permit limits | **Phases 0–5** — long-lead setup, validate demand, tech prototype, hero Gloam + Rive template, build the MVP loop, and **VALIDATE the loop.** Get to a proven core here. |
+| **Jun–Aug 2026** | HK, full-time, no permit limits | **Phases 0–5** — long-lead setup, validate demand, tech prototype, hero Gloam + 3D template, build the MVP loop, and **VALIDATE the loop.** Get to a proven core here. |
 | **Sept 2026** | Relocating to Vancouver | Buffer month — settle in, light work only, plug into UBC. |
 | **Fall term (Sept–Dec)** | UBC, ≤24h/week on business | **Phases 6–8** — mass-produce the 12 Gloams, build monetization + compliance, store listing + TestFlight beta (recruit testers on campus — they ARE your 18–30 demographic). |
 | **Winter break (late Dec–Jan)** | Full-time allowed | **Phase 9 — launch push** + kick off Phase 10 growth. |
@@ -27,7 +27,7 @@ You're an HK permanent resident, building this summer in HK, then moving to UBC 
 1. **Keep the business "based" in Hong Kong, at least at first.** Set up your **Apple Developer account, payout bank account, and any company under HK** — where you have residency, banking, and no study-permit entanglement. This keeps your app revenue cleanly separate from your Canadian student status. **But:** once you're physically studying in Canada you may become a **Canadian tax resident** (Canada taxes worldwide income) — talk to a **cross-border tax advisor** before you earn meaningful revenue.
 2. **Verify the work rules.** The self-employment / 24h-per-week / business-ownership rules for study permits have nuance and change — confirm your specific situation with **UBC International Student Advising** and IRCC (or an immigration lawyer) early in the fall. Non-compliance can affect your status.
 
-**Leverage UBC once you arrive (free fuel):** join **entrepreneurship@UBC (e@UBC)** and the **Venture Mentoring Service** for mentorship + seed funding, and **HATCH Venture Builder** later for acceleration. Use the campus for **beta recruitment** and possibly a **co-founder / illustrator** from UBC's design talent.
+**Leverage UBC once you arrive (free fuel):** join **entrepreneurship@UBC (e@UBC)** and the **Venture Mentoring Service** for mentorship + seed funding, and **HATCH Venture Builder** later for acceleration. Use the campus for **beta recruitment** and possibly a **co-founder / 3D or 2D artist** from UBC's design talent.
 
 ---
 
@@ -38,7 +38,7 @@ The whole point of Phase 0 is to start the clocks that you can't speed up later.
 - [ ] Enroll in **Apple Developer Program** ($99/yr) using your **HK Apple ID** — needed for everything. Set up your **HK bank account as the payout account** now, while you have easy access to HK banking. 
 - [ ] 🔑 **Request the Family Controls (Distribution) entitlement TODAY.** Submitted by the Account Holder. Approval takes ~4 days–4 weeks; it gates your launch. (Write a clear digital-wellbeing justification.)
 - [x] **Name chosen: app = "Gloam"**, creatures = "Gloams" (backup: **Wickle**). See [name shortlist](app-name-shortlist.md).
-- [x] Secure the name: domain registered — **gloamapp.com**; file **US trademark in software class (Nice 9/42)** — open there (existing "GLOAM" mark is vape-only); confirm no exact iOS app named Gloam before launch.
+- [x] Secure the name: register **gloam.app / getgloam.com** (gloam.com likely taken); file **US trademark in software class (Nice 9/42)** — open there (existing "GLOAM" mark is vape-only); confirm no exact iOS app named Gloam before launch.
 - [x] Business entity: a **sole proprietorship under HK** is fine to start (or stay personal until revenue). Consider an **HK company** later if revenue grows. Keep it HK-based to avoid tangling app income with your Canadian study-permit status.
 - [x] Buy the **domain** for your landing page.
 - [x] 📌 **Flag for the fall:** before earning meaningful revenue in Canada, consult a **cross-border (HK↔Canada) tax advisor** and **UBC International Student Advising** re: tax residency + study-permit work rules.
@@ -55,7 +55,7 @@ The whole point of Phase 0 is to start the clocks that you can't speed up later.
 Don't build for months on an unproven idea.
 
 **📣 Growth**
-- [ ] Build the **landing page** — an art-led, ~1-week cinematic brand piece in `landing/` with an email/waitlist signup — follow the [landing page checklist](landing-page-checklist.md) (v2: asset sprint → design direction → GSAP scroll story).
+- [ ] Build a one-page **landing page** (concept + "cozy creatures you earn by focusing") with an email/waitlist signup.
 - [ ] Post the concept (mockup of a Gloam + the hook) on **TikTok, Reddit (r/productivity, r/digitalminimalism), X**. Watch for save/share/comment signal.
 - [ ] DM/interview **10–15 target users (18–30)**: do they currently pay for screen-time apps? Would the collectible hook make them stick?
 
@@ -75,8 +75,8 @@ Don't build for months on an unproven idea.
 
 ## PHASE 3 — Hero character + visual system (Weeks 3–5, 🎨 parallel) 
 Follow [figures→app roadmap](figures-to-app-roadmap.md) Stages 0–3.
-- [ ] ~~Generate → pick~~ (done 2026-06-09 — style locked in [gloam-style-reference.md](gloam-style-reference.md)) → **commission the human artist to finalize Steep** per [artist-commission-brief.md](artist-commission-brief.md): reference pack → paid test piece → full layered commission (~$200–750 all-in, incl. the 1-page style sheet the artist delivers).
-- [ ] Build the **Rive template** (idle + glow + Spark/Glow/Radiant state machine + reusable reveal).
+- [ ] ~~Generate → pick~~ (done 2026-06-09 — style locked in [gloam-style-reference.md](gloam-style-reference.md)) → **produce Steep as a 3D model** per [artist-commission-brief.md](artist-commission-brief.md): **Plan A — DIY Meshy (image→3D) + Blender** cleanup/rig/emission (timeboxed), **Plan B — commission a 3D character artist** (~$200–800) if DIY stalls. Output: a rigged **USDZ** with open-eyed default + savor/blink blendshapes + emission-driven evolution.
+- [ ] Build the **3D template** in RealityKit/SceneKit: load the USDZ, **drag-to-spin**, idle incl. **ambient blink + a shared "savor" beat** (blendshapes), **emission-driven** Spark/Glow/Radiant, reusable reveal. (Real-time primary; pre-rendered turntable as fallback.)
 - [ ] ⚖️ Once the hero design is locked, **file a trademark** for the app + species name.
 
 **GATE 3:** one Gloam, fully animated, that you're proud of, plus a style guide that makes the other 12 a copy-paste job.
@@ -90,8 +90,8 @@ Build the [app spec](docs/superpowers/specs/2026-06-08-screen-time-blindbox-desi
 - [ ] **Onboarding** + Screen Time authorization (clear "why").
 - [ ] **Session flow**: pick apps → set duration → start → shield → completion detection → **award coins** (+ streak + daily bonus, with daily cap).
 - [ ] **Custom shield screen** (ShieldConfiguration) — "Focus active, come back to earn your reward."
-- [ ] **Blind-box**: weighted random draw → Rive reveal → add to collection → duplicate→shards.
-- [ ] **Active companion** on Home: render the Gloam's Rive, drive evolution from current streak.
+- [ ] **Blind-box**: weighted random draw → 3D reveal → add to collection → duplicate→shards.
+- [ ] **Active companion** on Home: render the Gloam's 3D model (spinnable), drive evolution from current streak (emission + scale).
 - [ ] **Collection gallery**: owned + silhouettes of un-owned (the chase).
 - [ ] **Themes/backgrounds**: unlock + apply.
 - [ ] Wire in **Steep + 2–3 placeholders** (don't need all 13 yet).
@@ -113,7 +113,7 @@ Build the [app spec](docs/superpowers/specs/2026-06-08-screen-time-blindbox-desi
 Follow [figures→app roadmap](figures-to-app-roadmap.md) Stages 6–7.
 - [ ] Produce the other **12 Gloams** (incl. secret Lull), each base + 3 stages, via character-sheet `--cref` + style guide; human-clean.
 - [ ] Set review: rarities read at a glance; cohesive set.
-- [ ] Drop art into the Rive template; export.
+- [ ] Run each through the Meshy → Blender pipeline; export USDZ + turntable into the template.
 - [ ] Produce the **background/theme** art set.
 - [ ] Fill out `gloams.json` (full catalog + odds + thresholds).
 
@@ -163,7 +163,7 @@ Follow [figures→app roadmap](figures-to-app-roadmap.md) Stages 6–7.
 - [ ] Iterate monetization (subscription price tests, theme drops).
 - [ ] Only **add a backend** if you need cross-device sync / leaderboards / social — and keep Screen Time usage data on-device regardless.
 - [ ] Revisit **gacha rules** only if you ever sell currency/boxes for cash (then: published odds + age gate).
-- [ ] 🎓 **Tap UBC's ecosystem:** apply to **entrepreneurship@UBC (e@UBC)** programs for mentorship + seed funding, use **Venture Mentoring Service** for ongoing advice, and target **HATCH Venture Builder** once you have traction. Look for student-founder grants/competitions and a possible **co-founder or illustrator** in UBC's talent pool.
+- [ ] 🎓 **Tap UBC's ecosystem:** apply to **entrepreneurship@UBC (e@UBC)** programs for mentorship + seed funding, use **Venture Mentoring Service** for ongoing advice, and target **HATCH Venture Builder** once you have traction. Look for student-founder grants/competitions and a possible **co-founder or 3D/2D artist** in UBC's talent pool.
 
 ---
 
@@ -172,15 +172,15 @@ Follow [figures→app roadmap](figures-to-app-roadmap.md) Stages 6–7.
 |---|---|
 | Apple Developer Program | $99/yr |
 | Domain + landing page | ~$20–50 |
-| Illustrator (finalize hero + clean roster) | ~$300–1,500 |
-| Rive (free tier may suffice; paid) | $0–24/mo |
+| 3D character artist (fallback if DIY stalls; hero + roster) | ~$0–1,500 |
+| Meshy (AI image→3D) subscription · Blender (free) | ~$20–60/mo |
 | LLC formation (optional, pre-revenue) | ~$50–500 |
 | Trademark filing (optional but smart) | ~$250–350/class |
 | AI tools (image + coding) subscriptions | ~$20–60/mo |
 | **Realistic total to launch** | **~$1,000–3,000** |
 
 ## The critical path (what actually gates the finish line)
-`Entitlement request (Wk1) → tech prototype works (Wk4) → hero + Rive template (Wk5) → MVP loop (Wk10) → LOOP VALIDATES (Wk10) → mass-produce + monetize + store prep (Wk14) → beta (Wk16) → launch (Wk18)`
+`Entitlement request (Wk1) → tech prototype works (Wk4) → hero + 3D template (Wk5) → MVP loop (Wk10) → LOOP VALIDATES (Wk10) → mass-produce + monetize + store prep (Wk14) → beta (Wk16) → launch (Wk18)`
 
 Mapped to your calendar: **validate the loop (through GATE 5) before you leave HK in September** — that's the milestone that must clear in the no-restrictions full-time summer window. Everything after (mass-produce, monetize, beta, launch) fits the term-time 24h/week pace, with the **launch pushed into a break**.
 
