@@ -7,7 +7,7 @@ _Date: 2026-06-09 (v2 — restyled to match the approved picks) · Ready-to-past
 2. **Anchor with the approved references:** in Midjourney add `--sref` with [knit.png](knit.png), [moss.png](moss.png), [sprout.png](sprout.png) (`--sw 200` if results drift); in SD use img2img/IP-Adapter from the closest of the three at ~0.5–0.65 denoise.
 3. Generate variations, pick the strongest, then iterate the prop + glow.
 4. Optionally append an **evolution-stage modifier** (bottom of this doc) to explore Spark / Glow / Radiant.
-5. ⚠️ These prompts are **exploration + the Meshy input image** for the 3D pipeline. The ownable asset comes from **Meshy (image→3D) + substantial Blender authoring**, exported as a rigged **USDZ** (see [artist-commission-brief.md](artist-commission-brief.md)). For the best mesh, generate a **clean front + ¾ view on a plain background**.
+5. ⚠️ These are the **dark-room "beauty" prompts** — for concept art, blind-box reveal art, and marketing. **Do NOT feed these to Meshy** (the dark background + glow + steam wreck the mesh). For the **3D-model inputs**, use the clean model-sheet prompts in [midjourney-meshy-input-prompts.md](midjourney-meshy-input-prompts.md). The ownable asset comes from **Meshy + substantial Blender authoring** → USDZ (see [artist-commission-brief.md](artist-commission-brief.md)).
 
 ## Shared negative prompt (use with every character)
 > neon, oversaturated, sharp edges, scary, busy detail, realistic human, limbs with fingers, glossy plastic, text, watermark, harsh lighting, bright background

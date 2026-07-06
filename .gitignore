@@ -56,3 +56,4 @@ xcuserdata/
 *.mobileprovision
 *.cer
 secrets.xcconfig
+.DS_Store

@@ -61,6 +61,7 @@ So you make **two different images**:
 - **B. The beauty shot (for marketing/reference only):** your existing dark-room glow prompts. Keep it as a *look reference*, don't feed it to Meshy.
 
 ### 1.1 The model-sheet prompt (copy-paste, swap the character bits)
+> 📄 **All 13 ready-made model-sheet prompts + the turnaround prompt:** [midjourney-meshy-input-prompts.md](midjourney-meshy-input-prompts.md). The template below shows the pattern.
 > _A small round dumpling-shaped cozy creature, [BODY COLOR] matte body, [PROP e.g. holding a small ceramic tea cup], two tiny dot eyes open, tiny smile, soft blush — rendered as a simple soft 3D toy figure, **full body, standing straight, facing forward, A-pose (arms slightly away from body)**, **even soft studio lighting, flat plain light-grey background, no dramatic shadows, no glow, no bloom**, centered, whole character in frame, clean and simple --style raw_
 
 Notes:
@@ -97,15 +98,13 @@ You'll use **Image to 3D**. ([How to use Image to 3D](https://help.meshy.ai/en/a
 ### 2.1 Steps
 1. **New → Image to 3D.** Upload your front model-sheet (and side/¾ if you have them → enable **Multi-view**).
 2. **AI model: Meshy 6** (latest/best quality).
-3. **Topology:** two choices —
-   - **Low Poly (Beta)** → clean, game-ready mesh out of the box. **Best for you as a beginner** (less Blender cleanup).
-   - **Standard** → high-detail but messy topology you must optimize in Blender. Use only if Low Poly loses the cute shape.
-4. **Target polycount:** aim **~15–40k** (these are tiny on screen; you don't need millions).
-5. **Symmetry: ON** (Gloams are symmetric — this fixes a lopsided pose).
-6. **Pose: A-pose / T-pose** (rig-ready; matters later for animation).
-7. **Image Enhancement: OFF.** (It's for real photos. Your input is a clean illustration — leave it off.)
-8. **Add a short text prompt** for the *surface*: e.g. `matte soft toy material, [body color], subtle soft surface, no gloss`. The image gives shape; the prompt nudges texture.
-9. **Generate.** ~1 minute. Preview by spinning it in Meshy.
+3. **Mode: Standard** (NOT Low Poly). Low-Poly Mode is built for hard-surface game props and strips the cute roundness off an organic blob. Use Standard for the full shape, then reduce polys in step 8.
+4. **Topology: Quad** (smooth organic surface; quads are far nicer to edit in Blender than triangles).
+5. **Symmetry: ON** (Gloams are symmetric — fixes a lopsided result).
+6. **Image Enhancement: OFF** (it's for real photos; your input is a render/illustration).
+7. **Multi-view: YES.** Upload your front image, click **"Generate Multi-view"** — Meshy predicts the sides/back/¾ from one image and builds from all 4 (much better back coverage for a model you'll spin). Works best on a clean, evenly-lit, plain-background subject.
+8. **Add a short surface prompt:** e.g. `matte soft toy material, [body color], no gloss, no glow`. Image = shape; prompt = texture.
+9. **Generate** (~1 min). Then **Remesh** down to **~15–40k tris** for mobile (or Decimate in Blender later) — don't ship the dense Standard mesh.
 
 ### 2.2 Judge it, then fix cheaply
 - **Shape wrong / lumpy?** Try a **cleaner input image** or toggle Low Poly ↔ Standard. Re-generate.

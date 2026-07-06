@@ -34,6 +34,7 @@ pick apps + duration → start session → apps shielded → session completes �
 - `00-MASTER-ROADMAP.md` — full plan, phases in order
 - `focus-spirits-character-bible.md` · `art-brief-hero-gloam-steep.md` · `figures-to-app-roadmap.md` · `blind-box-figure-strategy.md` — character/art detail
 - `3d-art-pipeline-guide.md` — **step-by-step Midjourney → Meshy → Blender → USDZ guide** (beginner; how to model each Gloam consistently) · `artist-commission-brief.md` — Plan A (DIY) / Plan B (hire a 3D artist)
+- `midjourney-meshy-input-prompts.md` — clean **model-sheet prompts** for Meshy (+ turnaround prompt) · `ai-image-prompts-series-1.md` — dark-room **beauty** prompts (concept/marketing; NOT for Meshy)
 - `app-name-shortlist.md` — naming (app = Gloam, creatures = Gloams)
 
 ## Build & test (run from repo root)
