@@ -1,0 +1,367 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+  -webkit-text-size-adjust: 100%;
+}
+
+html.lenis {
+  height: auto;
+  scroll-behavior: auto;
+}
+.lenis.lenis-smooth {
+  scroll-behavior: auto !important;
+}
+
+body {
+  background: var(--bg);
+  color: var(--cream);
+  font-family: var(--font);
+  font-size: var(--step-0);
+  line-height: 1.6;
+  overflow-x: hidden;
+  min-height: 100vh;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+/* every piece of glowing art sits on its own near-black backdrop and is
+   composited into the page with screen blending — never alpha-cut */
+.art {
+  mix-blend-mode: screen;
+  background: transparent;
+}
+
+ul,
+ol {
+  list-style: none;
+}
+
+a {
+  color: var(--muted);
+  text-decoration: none;
+  transition: color 0.3s var(--ease-soft);
+}
+a:hover {
+  color: var(--halo);
+}
+
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+}
+
+/* ---------- typography ---------- */
+
+h1,
+h2,
+h3,
+.bigline {
+  font-weight: 800;
+  line-height: 1.15;
+  letter-spacing: -0.01em;
+  text-wrap: balance;
+}
+
+h1 {
+  font-size: var(--step-4);
+}
+
+h2 {
+  font-size: var(--step-3);
+}
+
+.bigline {
+  font-size: var(--step-3);
+}
+
+.glow-text {
+  color: var(--halo);
+  text-shadow: 0 0 24px rgba(245, 166, 35, 0.35), 0 0 90px rgba(245, 166, 35, 0.2);
+}
+
+.sub {
+  color: var(--muted);
+  max-width: var(--text-max);
+  font-size: var(--step-0);
+}
+
+.sub--dim {
+  color: var(--faint);
+}
+
+.whisper {
+  color: var(--faint);
+  font-size: var(--step--1);
+}
+
+/* ---------- ambient layer ---------- */
+
+.ambient {
+  position: fixed;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+}
+
+/* generated bokeh backdrop — replaced by assets/plates/bokeh-01.avif when it exists */
+.ambient__bokeh {
+  position: absolute;
+  inset: -5%;
+  background:
+    radial-gradient(38rem 30rem at 78% 22%, rgba(245, 166, 35, 0.07), transparent 65%),
+    radial-gradient(30rem 26rem at 15% 75%, rgba(255, 201, 122, 0.05), transparent 65%),
+    radial-gradient(3.5rem 3.5rem at 24% 28%, rgba(255, 201, 122, 0.05), transparent 70%),
+    radial-gradient(2.5rem 2.5rem at 68% 64%, rgba(245, 166, 35, 0.06), transparent 70%),
+    radial-gradient(4.5rem 4.5rem at 88% 82%, rgba(255, 201, 122, 0.04), transparent 70%),
+    radial-gradient(2rem 2rem at 42% 12%, rgba(255, 201, 122, 0.05), transparent 70%),
+    radial-gradient(120% 120% at 50% 45%, var(--bg) 0%, var(--bg-deep) 100%);
+  background-color: var(--bg-deep);
+}
+.ambient__bokeh.has-image {
+  background-size: cover;
+  background-position: center;
+}
+
+#fireflies {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+
+#cursor-glow {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 38rem;
+  height: 38rem;
+  margin: -19rem 0 0 -19rem;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(255, 201, 122, 0.75) 0%, rgba(245, 166, 35, 0.3) 35%, transparent 70%);
+  opacity: 0;
+  mix-blend-mode: screen;
+  filter: none;
+  will-change: transform;
+}
+
+/* ---------- scenes shell ---------- */
+
+main {
+  position: relative;
+  z-index: 1;
+}
+
+.scene {
+  position: relative;
+  padding: var(--space-6) var(--space-3);
+}
+
+.scene__inner {
+  max-width: var(--text-max);
+  margin: 0 auto;
+  display: grid;
+  gap: var(--space-3);
+  justify-items: center;
+  text-align: center;
+}
+
+.scene__inner--wide {
+  max-width: var(--content-max);
+}
+
+.scene__heading {
+  text-align: center;
+}
+
+/* wide cinematic plates — generated stand-ins until real 21:9 art drops in */
+.plate {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  pointer-events: none;
+}
+.plate--generated {
+  background:
+    radial-gradient(60rem 24rem at 50% 96%, rgba(245, 166, 35, 0.1), transparent 70%),
+    radial-gradient(24rem 16rem at 50% 88%, rgba(255, 201, 122, 0.08), transparent 70%);
+}
+.plate.has-image {
+  background-size: cover;
+  background-position: center;
+  mix-blend-mode: screen;
+}
+
+/* ---------- signup form ---------- */
+
+.signup {
+  display: flex;
+  gap: var(--space-1);
+  width: min(100%, 28rem);
+  padding: 0.4rem;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid rgba(242, 230, 210, 0.12);
+  backdrop-filter: blur(6px);
+  transition: border-color 0.4s var(--ease-soft), box-shadow 0.4s var(--ease-soft);
+}
+
+.signup:focus-within {
+  border-color: rgba(245, 166, 35, 0.45);
+  box-shadow: 0 0 32px rgba(245, 166, 35, 0.12);
+}
+
+.signup input {
+  flex: 1;
+  min-width: 0;
+  border: 0;
+  background: transparent;
+  color: var(--cream);
+  font-family: inherit;
+  font-size: var(--step-0);
+  padding: 0.6rem 1rem;
+  outline: none;
+}
+
+.signup input::placeholder {
+  color: var(--faint);
+}
+
+.signup button {
+  border: 0;
+  border-radius: 999px;
+  padding: 0.65rem 1.35rem;
+  font-family: inherit;
+  font-weight: 800;
+  font-size: var(--step--1);
+  white-space: nowrap;
+  color: #241703;
+  background: linear-gradient(180deg, var(--halo), var(--amber));
+  box-shadow: 0 0 18px rgba(245, 166, 35, 0.35);
+  cursor: pointer;
+  transition: transform 0.3s var(--ease-soft), box-shadow 0.3s var(--ease-soft);
+}
+
+.signup button:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 0 28px rgba(245, 166, 35, 0.5);
+}
+
+.signup button:disabled {
+  opacity: 0.7;
+  cursor: wait;
+  transform: none;
+}
+
+.signup.is-error {
+  border-color: rgba(232, 120, 90, 0.6);
+  animation: nudge 0.3s var(--ease-soft);
+}
+
+@keyframes nudge {
+  25% { transform: translateX(-4px); }
+  75% { transform: translateX(4px); }
+}
+
+.signup-thanks {
+  display: grid;
+  gap: var(--space-1);
+  justify-items: center;
+  text-align: center;
+  width: min(100%, 28rem);
+}
+
+.signup-thanks p {
+  color: var(--cream);
+}
+
+.signup-thanks .copy-link {
+  border: 1px solid rgba(245, 166, 35, 0.4);
+  background: transparent;
+  color: var(--halo);
+  font-family: inherit;
+  font-weight: 700;
+  font-size: var(--step--1);
+  border-radius: 999px;
+  padding: 0.5rem 1.2rem;
+  cursor: pointer;
+  transition: background 0.3s var(--ease-soft);
+}
+
+.signup-thanks .copy-link:hover {
+  background: rgba(245, 166, 35, 0.1);
+}
+
+@media (max-width: 480px) {
+  .signup {
+    flex-direction: column;
+    border-radius: var(--radius);
+    padding: 0.6rem;
+  }
+  .signup button {
+    width: 100%;
+    padding: 0.8rem;
+  }
+}
+
+/* ---------- footer ---------- */
+
+.footer {
+  position: relative;
+  display: flex;
+  gap: var(--space-1);
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  padding-top: var(--space-5);
+  color: var(--faint);
+  font-size: var(--step--1);
+}
+
+.footer__dot {
+  opacity: 0.5;
+}
+
+/* ---------- reduced motion / reveal fallback ---------- */
+
+.reveal {
+  opacity: 1;
+}
+
+html.reduced .reveal,
+html.reduced .beat,
+html.reduced .card {
+  opacity: 0;
+  transform: none;
+  transition: opacity 0.6s var(--ease-soft);
+}
+
+html.reduced .is-visible {
+  opacity: 1 !important;
+}
+
+html.reduced #cursor-glow,
+html.reduced #fireflies,
+html.reduced .scroll-hint {
+  display: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}

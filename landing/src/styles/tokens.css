@@ -1,0 +1,37 @@
+/* Gloam brand tokens — from gloam-style-reference.md / landing-page-checklist.md */
+:root {
+  /* color */
+  --bg: #17110c;            /* warm near-black base */
+  --bg-deep: #0e0a06;       /* deepest shadow */
+  --amber: #f5a623;         /* signature glow core */
+  --halo: #ffc97a;          /* soft outer halo */
+  --cream: #f2e6d2;         /* primary text */
+  --muted: #b3a48e;         /* secondary text, warm grey */
+  --faint: #6e6252;         /* footer / whisper text */
+  --cold: #7f93b3;          /* scene-2 phone-glow only */
+
+  /* type */
+  --font: 'Nunito', ui-rounded, -apple-system, 'SF Pro Rounded', system-ui, sans-serif;
+  --step--1: clamp(0.83rem, 0.8rem + 0.15vw, 0.94rem);
+  --step-0: clamp(1rem, 0.95rem + 0.25vw, 1.13rem);
+  --step-1: clamp(1.25rem, 1.15rem + 0.5vw, 1.5rem);
+  --step-2: clamp(1.56rem, 1.35rem + 1vw, 2.1rem);
+  --step-3: clamp(1.95rem, 1.55rem + 2vw, 3rem);
+  --step-4: clamp(2.44rem, 1.75rem + 3.5vw, 4.2rem);
+
+  /* space */
+  --space-1: 0.5rem;
+  --space-2: 1rem;
+  --space-3: 1.5rem;
+  --space-4: 2.5rem;
+  --space-5: 4rem;
+  --space-6: 7rem;
+
+  /* layout */
+  --content-max: 68rem;
+  --text-max: 34rem;
+  --radius: 1.25rem;
+
+  /* motion */
+  --ease-soft: cubic-bezier(0.33, 1, 0.68, 1);
+}

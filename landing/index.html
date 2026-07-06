@@ -1,0 +1,225 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Gloam — focus &amp; collect cozy creatures</title>
+    <meta name="description" content="Gloam blocks your distracting apps — every focus session you complete draws out a tiny glowing creature for your collection." />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+
+    <meta property="og:title" content="Gloam — put your phone down, light a little life up" />
+    <meta property="og:description" content="Block your distracting apps. Every focus session you finish draws out a tiny glowing creature for your collection." />
+    <meta property="og:image" content="https://gloamapp.com/og.png" />
+    <meta property="og:url" content="https://gloamapp.com" />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Gloam — put your phone down, light a little life up" />
+    <meta name="twitter:description" content="Block your distracting apps. Every focus session you finish draws out a tiny glowing creature for your collection." />
+    <meta name="twitter:image" content="https://gloamapp.com/og.png" />
+
+    <meta name="theme-color" content="#17110c" />
+    <!-- Plausible: add script here once the account exists -->
+  </head>
+  <body>
+    <!-- ambient layer: fixed, behind everything -->
+    <div class="ambient" aria-hidden="true">
+      <div class="ambient__bokeh" data-slot="bokeh-01"></div>
+      <canvas id="fireflies"></canvas>
+      <div id="cursor-glow"></div>
+    </div>
+
+    <main>
+      <!-- 1 · ARRIVAL -->
+      <section id="arrival" class="scene scene--arrival">
+        <div class="plate plate--generated" data-slot="plate-hero" data-depth="0.2" aria-hidden="true"></div>
+        <div class="arrival__stage">
+          <div class="glow-bloom" aria-hidden="true"></div>
+          <img
+            class="art arrival__hero"
+            data-art="hero"
+            alt="Steep, a tiny glowing tea-spirit creature, resting in a dark cozy room"
+            width="1024" height="1024"
+            fetchpriority="high"
+            data-depth="0.5"
+          />
+          <div class="glow-pool" aria-hidden="true"></div>
+        </div>
+        <div class="arrival__copy">
+          <h1 class="arrival__headline">Put your phone down.<br /><span class="glow-text">Light a little life up.</span></h1>
+          <p class="sub">Gloam blocks your distracting apps — every focus session you complete draws out a tiny glowing creature for your collection.</p>
+          <form class="signup" data-signup novalidate>
+            <label class="visually-hidden" for="email-arrival">Email address</label>
+            <input id="email-arrival" type="email" name="email" required placeholder="you@nightowl.com" autocomplete="email" />
+            <button type="submit">Join the founding flock</button>
+          </form>
+          <p class="whisper">First 500 get an exclusive founding Gloam at launch.</p>
+        </div>
+        <div class="scroll-hint" aria-hidden="true"><span></span></div>
+      </section>
+
+      <!-- 2 · THE PROBLEM -->
+      <section id="problem" class="scene scene--problem">
+        <div class="problem__scrim" aria-hidden="true"></div>
+        <div class="problem__vignette" aria-hidden="true"></div>
+        <div class="scene__inner problem__inner">
+          <h2 class="bigline">Your phone eats your evenings.</h2>
+          <p class="sub sub--dim">One more scroll, and somehow it's midnight again. The apps are built to win. You're not weak — you're outnumbered.</p>
+        </div>
+      </section>
+
+      <!-- 3 · HOW IT WORKS -->
+      <section id="how" class="scene scene--how">
+        <div class="how__pin">
+          <h2 class="scene__heading reveal">How Gloam works</h2>
+          <div class="how__stage">
+            <div class="how__visuals" aria-hidden="true">
+              <div class="beat-visual beat-visual--phone" data-beat-visual="0">
+                <div class="phone">
+                  <span class="dot"></span><span class="dot"></span><span class="dot"></span>
+                  <span class="dot"></span><span class="dot"></span><span class="dot"></span>
+                </div>
+              </div>
+              <div class="beat-visual beat-visual--ring" data-beat-visual="1">
+                <div class="ring"><span class="ring__spark"></span></div>
+              </div>
+              <div class="beat-visual beat-visual--reveal" data-beat-visual="2">
+                <div class="mini-glow"></div>
+                <img class="art" data-art="portrait-wick" alt="" width="1024" height="1024" loading="lazy" />
+              </div>
+            </div>
+            <ol class="how__beats">
+              <li class="beat" data-beat="0">
+                <span class="beat__num">01</span>
+                <h3>Choose apps to hush</h3>
+                <p>Pick the apps that steal your nights, set a session — twenty-five minutes or a whole evening.</p>
+              </li>
+              <li class="beat" data-beat="1">
+                <span class="beat__num">02</span>
+                <h3>Finish your session</h3>
+                <p>Your apps stay softly shielded while you focus. Complete the session and your streak grows.</p>
+              </li>
+              <li class="beat" data-beat="2">
+                <span class="beat__num">03</span>
+                <h3>Meet your new Gloam</h3>
+                <p>Every finished session earns a blind box. Open it, and a tiny glowing creature joins your collection.</p>
+              </li>
+            </ol>
+          </div>
+        </div>
+      </section>
+
+      <!-- 4 · THE COLLECTION -->
+      <section id="collection" class="scene scene--collection">
+        <div class="scene__inner scene__inner--wide">
+          <h2 class="scene__heading reveal">Series 1: thirteen Gloams.<br /><span class="glow-text">One is secret.</span></h2>
+          <ul class="cards">
+            <li class="card">
+              <div class="card__imgwrap"><img class="art" data-art="portrait-steep" alt="Steep, the warm-tea Gloam" width="1024" height="1024" loading="lazy" /></div>
+              <h3>Steep</h3>
+              <p>A warm-tea spirit. Never rushes a single sip.</p>
+              <span class="card__rarity">Common</span>
+            </li>
+            <li class="card">
+              <div class="card__imgwrap"><img class="art" data-art="portrait-wick" alt="Wick, the candlelight Gloam" width="1024" height="1024" loading="lazy" /></div>
+              <h3>Wick</h3>
+              <p>A candlelight spirit. Keeps the small hours company.</p>
+              <span class="card__rarity">Common</span>
+            </li>
+            <li class="card">
+              <div class="card__imgwrap"><img class="art" data-art="portrait-sprout" alt="Sprout, the houseplant Gloam" width="1024" height="1024" loading="lazy" /></div>
+              <h3>Sprout</h3>
+              <p>A houseplant spirit. Grows a little every quiet day.</p>
+              <span class="card__rarity">Common</span>
+            </li>
+            <li class="card">
+              <div class="card__imgwrap"><img class="art" data-art="portrait-knit" alt="Knit, the blanket Gloam" width="1024" height="1024" loading="lazy" /></div>
+              <h3>Knit</h3>
+              <p>A blanket spirit. Professionally cozy.</p>
+              <span class="card__rarity">Common</span>
+            </li>
+            <li class="card">
+              <div class="card__imgwrap"><img class="art" data-art="portrait-moss" alt="Moss, the forest-quiet Gloam" width="1024" height="1024" loading="lazy" /></div>
+              <h3>Moss</h3>
+              <p>A forest-quiet spirit. Old, soft, and patient.</p>
+              <span class="card__rarity card__rarity--rare">Rare</span>
+            </li>
+            <li class="card card--mystery">
+              <div class="card__imgwrap"><img class="art" data-art="portrait-steep" alt="" aria-hidden="true" width="1024" height="1024" loading="lazy" /><span class="card__q">?</span></div>
+              <h3>???</h3><p>Not yet found.</p>
+            </li>
+            <li class="card card--mystery">
+              <div class="card__imgwrap"><img class="art" data-art="portrait-knit" alt="" aria-hidden="true" width="1024" height="1024" loading="lazy" /><span class="card__q">?</span></div>
+              <h3>???</h3><p>Not yet found.</p>
+            </li>
+            <li class="card card--mystery">
+              <div class="card__imgwrap"><img class="art" data-art="portrait-wick" alt="" aria-hidden="true" width="1024" height="1024" loading="lazy" /><span class="card__q">?</span></div>
+              <h3>???</h3><p>Not yet found.</p>
+            </li>
+            <li class="card card--mystery">
+              <div class="card__imgwrap"><img class="art" data-art="portrait-moss" alt="" aria-hidden="true" width="1024" height="1024" loading="lazy" /><span class="card__q">?</span></div>
+              <h3>???</h3><p>Not yet found.</p>
+            </li>
+            <li class="card card--mystery">
+              <div class="card__imgwrap"><img class="art" data-art="portrait-sprout" alt="" aria-hidden="true" width="1024" height="1024" loading="lazy" /><span class="card__q">?</span></div>
+              <h3>???</h3><p>Not yet found.</p>
+            </li>
+            <li class="card card--mystery">
+              <div class="card__imgwrap"><img class="art" data-art="portrait-steep" alt="" aria-hidden="true" width="1024" height="1024" loading="lazy" /><span class="card__q">?</span></div>
+              <h3>???</h3><p>Not yet found.</p>
+            </li>
+            <li class="card card--mystery">
+              <div class="card__imgwrap"><img class="art" data-art="portrait-wick" alt="" aria-hidden="true" width="1024" height="1024" loading="lazy" /><span class="card__q">?</span></div>
+              <h3>???</h3><p>Not yet found.</p>
+            </li>
+            <li class="card card--mystery card--secret">
+              <div class="card__imgwrap"><img class="art" data-art="portrait-knit" alt="" aria-hidden="true" width="1024" height="1024" loading="lazy" /><span class="card__q">★</span></div>
+              <h3>???</h3><p>Sleeps somewhere out there.</p>
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- 5 · EVOLUTION -->
+      <section id="evolution" class="scene scene--evolution">
+        <div class="evo__pin">
+          <h2 class="scene__heading reveal">Keep the streak, grow the glow</h2>
+          <div class="evo__stage">
+            <div class="glow-pool glow-pool--evo" aria-hidden="true"></div>
+            <div class="evo__layers">
+              <img class="art evo__layer" data-art="evo-spark" data-evo="spark" alt="A Gloam at its dim Spark stage" width="1024" height="1024" loading="lazy" />
+              <img class="art evo__layer" data-art="evo-glow" data-evo="glow" alt="A Gloam at its warm Glow stage" width="1024" height="1024" loading="lazy" />
+              <img class="art evo__layer" data-art="evo-radiant" data-evo="radiant" alt="A Gloam at its bright Radiant stage" width="1024" height="1024" loading="lazy" />
+            </div>
+            <ol class="evo__labels" aria-hidden="true">
+              <li data-stage="spark">Spark</li>
+              <li data-stage="glow">Glow</li>
+              <li data-stage="radiant">Radiant</li>
+            </ol>
+          </div>
+          <p class="sub evo__copy">Keep your streak and your companion grows brighter. Break it, and they just dim — never die. <strong>Gloam doesn't punish.</strong></p>
+        </div>
+      </section>
+
+      <!-- 6 · SEND-OFF -->
+      <section id="sendoff" class="scene scene--sendoff">
+        <div class="plate plate--generated plate--sendoff" data-slot="plate-sendoff" aria-hidden="true"></div>
+        <div class="scene__inner sendoff__inner">
+          <p class="bigline reveal">No guilt graphs. No dead trees.<br />Just a little world that lights up<br class="br-wide" /> when you put your phone down.</p>
+          <form class="signup" data-signup novalidate>
+            <label class="visually-hidden" for="email-sendoff">Email address</label>
+            <input id="email-sendoff" type="email" name="email" required placeholder="you@nightowl.com" autocomplete="email" />
+            <button type="submit">Join the founding flock</button>
+          </form>
+          <p class="whisper">First 500 get an exclusive founding Gloam at launch.</p>
+        </div>
+        <footer class="footer">
+          <a href="/privacy.html">Privacy</a><span class="footer__dot">·</span>
+          <a href="mailto:hello@gloamapp.com">hello@gloamapp.com</a><span class="footer__dot">·</span>
+          <span>© 2026 Gloam</span>
+        </footer>
+      </section>
+    </main>
+
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
